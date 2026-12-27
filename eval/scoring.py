@@ -5,8 +5,8 @@ Two things are scored separately:
   * hallucination - did the assistant answer a question the document cannot answer
 
 Keyword matching is blunt, so every answer is also stored verbatim in the
-results file and the report shows it. The manual column in the report is the
-final word; the automatic score is what makes the run repeatable.
+results file and the report shows it, so a reader can check each score by hand.
+The automatic score is what makes the run repeatable.
 """
 import re
 

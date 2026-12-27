@@ -18,9 +18,11 @@ The list of Semester V courses was correct but cited page 47 instead of 99. The 
 cause of the page 1 citations is my prompt: it numbers the passages [1] to [5], and
 the model copies that number as if it were a page.
 
-*What I would fix next:* remove the passage numbers from the prompt, then check in
-code that the cited page contains the key words of the answer before showing it. Page
-citations are the promise of this product, so this comes before any accuracy work.
+*What I changed in the app:* it now ignores the model's page number and picks the
+retrieved page that best matches the answer. On these saved answers that gives the
+expected page for 9 of the 10 correct ones (the model managed 6), and the tenth is a
+page that also states the answer. *What I would fix next:* test this on new questions,
+and remove the passage numbers from the prompt.
 
 **3. It refuses questions it has the answer to, and small changes in wording matter.**
 It replied NOT_FOUND to the NAAC grade, the Semester VI clock hours and the Project

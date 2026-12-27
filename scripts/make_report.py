@@ -144,6 +144,10 @@ def main() -> None:
         ]
 
     parts += [
+        "**Made something up, counting wrong answers too:** "
+        + ", ".join(f"{r['meta']['tag']} {sum(1 for q in r['records'] if not q['correct'] and not q['refused'])} "
+                    f"of {len(r['records'])}" for r in runs) + ".",
+        "",
         "How each number is produced:",
         "",
         "* **Accuracy** counts a question correct when the answer contains the facts I listed "

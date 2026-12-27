@@ -7,6 +7,7 @@ import re
 import time
 
 from . import llm
+from .retrieval import tokenize
 
 STRICT_SYSTEM = """You answer questions about one document using only the passages supplied.
 
@@ -25,7 +26,7 @@ brackets, like this: [p. 104]. If the document does not cover it, answer from
 your general knowledge."""
 
 # Accepts [p. 104], [p. 5, p. 24], (page 104) and [pages 5, 24].
-CITATION = re.compile(r"[\[(]\s*(?:pp?|pages?)\b\.?[^\])]*[\])]", re.IGNORECASE)
+CITATION = re.compile(r"[\[(]\s*(?:pp?|pages?)\b\.?\s*\d[^\])]*[\])]", re.IGNORECASE)
 NOT_FOUND = "NOT_FOUND"
 # Small models often decline in their own words instead of the exact token.
 DECLINES = re.compile(
@@ -64,6 +65,30 @@ def is_refusal(answer: str) -> bool:
     if NOT_FOUND in text.upper()[:40]:
         return True
     return bool(DECLINES.search(re.split(r"(?<=[a-z0-9)\]][.!?])\s", text, maxsplit=1)[0]))
+
+
+def source_pages(answer: str, question: str, passages: list, limit: int = 1) -> list:
+    """Pick the retrieved page whose text best supports the answer.
+
+    The model's own page number is often wrong, so the app works it out from
+    the passages instead. Words the answer adds beyond the question count
+    double, and words found in fewer passages count for more.
+    """
+    def words(text):
+        return set(tokenize(text))
+
+    by_page = {}
+    for passage in passages:
+        by_page.setdefault(passage["page"], set()).update(words(passage["text"]))
+    said = words(CITATION.sub(" ", answer))
+    asked = words(question)
+    spread = {w: sum(w in found for found in by_page.values()) for w in said | asked}
+
+    def support(page):
+        return sum((2.0 if w not in asked else 1.0) / spread[w]
+                   for w in (said | asked) if w in by_page[page])
+
+    return sorted(by_page, key=lambda page: -support(page))[:limit]
 
 
 def answer_question(question: str, retriever, config, embed_query) -> dict:

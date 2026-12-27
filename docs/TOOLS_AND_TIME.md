@@ -15,6 +15,7 @@ scoring rules, checked the university data and updated the write-ups. Specifical
 | `docs/EVALUATION.md` | Generated from the run files by `scripts/make_report.py`. Every number in it comes from a run that actually executed. |
 | The scoring rules | Tightened with Claude Code before the final runs, because the first version passed some wrong answers. |
 | The university sheet | Reputation follows a fixed rule on NIRF 2025 rank. The other six scores are judgement from general public information, drafted with the assistant. Sources for ranks and grades are listed in the sheet's write-up. |
+| Source page selection in the app, setup steps | Written by Claude after reviewing the repository against the brief. |
 | README, this page, the failure analysis | Drafted with the assistants. |
 
 Tools that touched the work: a local Qwen2.5 3B model through Ollama

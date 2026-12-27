@@ -28,12 +28,13 @@ is the 2.2 GB model download, so a slow connection takes longer. On a Mac, type
 
 ```bash
 # 1. the local model server and two small models (~2.2 GB together)
+ollama serve                    # in its own terminal; skip if the Ollama app is running
 ollama pull qwen2.5:3b          # 3.09B parameters, under the 4B limit
 ollama pull nomic-embed-text    # embeddings, 274 MB
-ollama serve                    # if it is not already running
 
 # 2. this repository
-git clone <this repo> && cd <this repo>
+git clone https://github.com/Slok9931/reducate-ai-ds-intern-assignment
+cd reducate-ai-ds-intern-assignment
 python -m pip install -r requirements.txt
 
 # 3. build the search index once (25 seconds on an M2 MacBook)
@@ -59,8 +60,13 @@ Four files do the real work, and none of them is longer than a page:
 | Retrieve | `rag/retrieval.py` | Hybrid search, top 5: `nomic-embed-text` similarity combined with BM25 keyword matching. The experiment in `docs/EVALUATION.md` compares it with similarity search alone. |
 | Answer | `rag/answer.py` | The five passages go to the model with one instruction that matters: answer only from these passages, cite the page in brackets, and reply `NOT_FOUND` if they do not contain the answer. |
 
-The app always prints the retrieved passages next to the answer, so the page is
-visible even when the model forgets to cite it.
+The model's page numbers are not reliable, so the app removes them and picks the
+source page itself, from the retrieved passage that best supports the answer
+(`source_pages` in `rag/answer.py`). On the saved hybrid run, the model's page matched
+the expected page for 6 of 10 correct answers and the app's choice for 9 of 10; the
+tenth is page 99, which also lists that course. I built this after seeing those
+failures, so it needs testing on new questions. The evaluation tables score the
+model's own citations. The app also prints the retrieved passages.
 
 `rag/index.py` caches the vectors in `index/`. It saves progress after every
 batch, so a slow machine can stop and resume without starting over.
@@ -92,6 +98,7 @@ run the commands above on another machine, they start fresh and replace the resu
 | Accuracy, hard 10 | 20% | **30%** |
 | Wrong answer given, 20 answerable | 40% | **20%** |
 | Made up an answer, 5 unanswerable | 0% | 0% |
+| Made up or wrong, all 25 | 32% | **16%** |
 | Cited a page it was never given | 8% | 12% |
 | Average response time | 4.8 s | 3.8 s |
 | Peak memory | 2573 MB | 2550 MB |
