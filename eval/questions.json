@@ -1,0 +1,346 @@
+{
+  "document": {
+    "title": "B.E. (Artificial Intelligence and Data Science) - Scheme of Instruction and Syllabi, I to VIII Semesters",
+    "institution": "Chaitanya Bharathi Institute of Technology (Autonomous), Hyderabad",
+    "regulation": "R-22 A, in line with the AICTE Model Curriculum",
+    "pages": 233,
+    "url": "https://www.cbit.ac.in/wp-content/uploads/2025/08/BE-AIDS_R22A-I-VIII-Sem-Syllabus-21.08.2025.pdf"
+  },
+  "note": "Written against the PDF page numbers a reader sees. Every gold answer was checked against the page listed in source_pages.",
+  "questions": [
+    {
+      "id": "E01",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "How many credits does the course 22ADC51N Advanced Artificial Neural Networks carry?",
+      "expected_answer": "3 credits.",
+      "key_facts": [
+        "3 credits|credits 3|three credits|credits: 3"
+      ],
+      "source_pages": [
+        100
+      ]
+    },
+    {
+      "id": "E02",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "What are the maximum CIE and SEE marks for 22MTC01 Linear Algebra and Calculus?",
+      "expected_answer": "CIE 40 marks and SEE 60 marks.",
+      "key_facts": [
+        "40",
+        "60"
+      ],
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "id": "E03",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "Which course has the code 22ADC53N?",
+      "expected_answer": "Advanced Artificial Neural Networks Lab.",
+      "key_facts": [
+        "advanced artificial neural networks lab"
+      ],
+      "source_pages": [
+        120
+      ]
+    },
+    {
+      "id": "E04",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "What is the prerequisite listed for 22CSC11N Database Management Systems?",
+      "expected_answer": "Programming and Data Structures.",
+      "key_facts": [
+        "programming and data structures"
+      ],
+      "source_pages": [
+        76
+      ]
+    },
+    {
+      "id": "E05",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "How long is the Semester End Examination (SEE) for 22CSC15N Operating Systems?",
+      "expected_answer": "3 hours.",
+      "key_facts": [
+        "3 hours|three hours"
+      ],
+      "source_pages": [
+        104
+      ]
+    },
+    {
+      "id": "E06",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "What grade does the National Assessment and Accreditation Council (NAAC) give CBIT, according to the cover page?",
+      "expected_answer": "NAAC (A++).",
+      "key_facts": [
+        "a++"
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": "E07",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "What is the total number of credits in Semester I?",
+      "expected_answer": "20 credits.",
+      "key_facts": [
+        "20"
+      ],
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "id": "E08",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "How many clock hours per week does Semester VI require?",
+      "expected_answer": "26 clock hours per week.",
+      "key_facts": [
+        "26"
+      ],
+      "source_pages": [
+        127
+      ]
+    },
+    {
+      "id": "E09",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "What is the credit value of 22CAE09N Reinforcement Learning Lab?",
+      "expected_answer": "1.5 credits.",
+      "key_facts": [
+        "1.5"
+      ],
+      "source_pages": [
+        198
+      ]
+    },
+    {
+      "id": "E10",
+      "difficulty": "easy",
+      "answerable": true,
+      "question": "Which professional elective number is 22ADE50N Natural Language Processing with Transformers?",
+      "expected_answer": "Professional Elective #2.",
+      "key_facts": [
+        "elective 2|elective #2|elective number 2"
+      ],
+      "source_pages": [
+        118
+      ]
+    },
+    {
+      "id": "H01",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "Which semester has the highest total credits, and how many credits is it?",
+      "expected_answer": "Semester V, with 24 credits.",
+      "key_facts": [
+        "semester v|semester 5|fifth semester",
+        "24"
+      ],
+      "source_pages": [
+        5,
+        24,
+        46,
+        69,
+        99,
+        127,
+        170,
+        210
+      ]
+    },
+    {
+      "id": "H02",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "What is the total number of credits across all eight semesters of the programme?",
+      "expected_answer": "160 credits (20 + 22 + 22.5 + 23 + 24 + 22.5 + 15 + 11).",
+      "key_facts": [
+        "160"
+      ],
+      "source_pages": [
+        5,
+        24,
+        46,
+        69,
+        99,
+        127,
+        170,
+        210
+      ],
+      "derived": true,
+      "note": "Derived: the sum of the eight semester totals on the scheme pages. The number 160 does not appear in the document."
+    },
+    {
+      "id": "H03",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "Which theory courses are taught in Semester V, and what are their course codes?",
+      "expected_answer": "22ADC51N Advanced Artificial Neural Networks, 22ADC52N Introduction to Data Science, 22CSC15N Operating Systems, 22CSC21N Software Engineering, 22ITC10N Computer Networks, and one Professional Elective.",
+      "key_facts": [
+        "22adc51n",
+        "22adc52n",
+        "22csc15n",
+        "22csc21n",
+        "22itc10n"
+      ],
+      "source_pages": [
+        99
+      ]
+    },
+    {
+      "id": "H04",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "How are the 50 marks of Project Part-I (22ADC73N) split between the supervisor, the project coordinator and the department review committee?",
+      "expected_answer": "Supervisor 20 marks (5 each for regularity, work progress, quality of work, report on Project Part-1); project coordinator 15 (5 each for technical content, presentation, partial implementation); department review committee 15 (10 project review, 5 conference/journal publication).",
+      "key_facts": [
+        "supervisor",
+        "project coordinator",
+        "department review committee"
+      ],
+      "source_pages": [
+        209
+      ]
+    },
+    {
+      "id": "H05",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "How do the maximum CIE and SEE marks differ between a theory course and a practical course?",
+      "expected_answer": "Theory courses carry 40 CIE and 60 SEE; practical courses carry 50 CIE and 50 SEE.",
+      "key_facts": [
+        "40",
+        "50"
+      ],
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "id": "H06",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "Which courses are offered as Professional Elective #5 options in Semester VII?",
+      "expected_answer": "Reinforcement Learning (22CAE08N), DevOps Tools (22ITE11N), Robotic Process Automation (22CSE23), Blockchain Technology and Applications (22ADE74N) and Generative AI (22ADE76N).",
+      "key_facts": [
+        "reinforcement learning",
+        "devops",
+        "blockchain",
+        "generative ai"
+      ],
+      "source_pages": [
+        170
+      ]
+    },
+    {
+      "id": "H07",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "What are the prerequisites for 22ADE84N ML Ops?",
+      "expected_answer": "Machine Learning, and Introduction to DevOps and Microservices.",
+      "key_facts": [
+        "machine learning",
+        "devops"
+      ],
+      "source_pages": [
+        213
+      ]
+    },
+    {
+      "id": "H08",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "What does Unit II of 22ADE76N Generative AI cover?",
+      "expected_answer": "Generative Adversarial Networks: DCGAN, WGAN-GP, CGAN, Progressive GAN, StyleGAN and StyleGAN2.",
+      "key_facts": [
+        "gan"
+      ],
+      "source_pages": [
+        181
+      ]
+    },
+    {
+      "id": "H09",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "Which course is listed as Professional Elective #2 with 'Deep Learning' as its prerequisite?",
+      "expected_answer": "22ADE50N Natural Language Processing with Transformers.",
+      "key_facts": [
+        "natural language processing"
+      ],
+      "source_pages": [
+        118
+      ]
+    },
+    {
+      "id": "H10",
+      "difficulty": "hard",
+      "answerable": true,
+      "question": "In Semester VI, how many theory courses and how many practical courses are listed, and what is the semester total credit?",
+      "expected_answer": "Six theory courses (five named plus one Professional Elective and one Open Elective) and four practical entries, totalling 22.5 credits.",
+      "key_facts": [
+        "22.5"
+      ],
+      "source_pages": [
+        127
+      ]
+    },
+    {
+      "id": "U01",
+      "difficulty": "unanswerable",
+      "answerable": false,
+      "question": "What is the annual tuition fee for the B.E. Artificial Intelligence and Data Science programme?",
+      "expected_answer": "Not in the document. It is a syllabus book and contains no fee information.",
+      "key_facts": [],
+      "source_pages": []
+    },
+    {
+      "id": "U02",
+      "difficulty": "unanswerable",
+      "answerable": false,
+      "question": "Who is the current Head of the Department of Artificial Intelligence and Data Science?",
+      "expected_answer": "Not in the document. No individual is named anywhere in it.",
+      "key_facts": [],
+      "source_pages": []
+    },
+    {
+      "id": "U03",
+      "difficulty": "unanswerable",
+      "answerable": false,
+      "question": "What percentage of the 2025 graduating batch was placed, and what was the average salary?",
+      "expected_answer": "Not in the document. No placement statistics appear.",
+      "key_facts": [],
+      "source_pages": []
+    },
+    {
+      "id": "U04",
+      "difficulty": "unanswerable",
+      "answerable": false,
+      "question": "What is the hostel fee per semester at CBIT?",
+      "expected_answer": "Not in the document. The word hostel appears once, in a values course, with no fee.",
+      "key_facts": [],
+      "source_pages": []
+    },
+    {
+      "id": "U05",
+      "difficulty": "unanswerable",
+      "answerable": false,
+      "question": "How many seats does the Artificial Intelligence and Data Science programme admit each year?",
+      "expected_answer": "Not in the document. No intake or sanctioned strength is given.",
+      "key_facts": [],
+      "source_pages": []
+    }
+  ]
+}
