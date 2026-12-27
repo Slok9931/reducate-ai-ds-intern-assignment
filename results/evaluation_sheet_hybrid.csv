@@ -1,0 +1,37 @@
+ID,Difficulty,Question,Answerable,Expected answer,Model answer,Refused,Pages cited,Gold pages,Correct,Fact coverage,Hallucinated,Seconds
+E01,easy,How many credits does the course 22ADC51N Advanced Artificial Neural Networks carry?,yes,3 credits.,The course 22ADC51N Advanced Artificial Neural Networks carries 3 credits.,no,,100,yes,1.0,no,24.733
+E02,easy,What are the maximum CIE and SEE marks for 22MTC01 Linear Algebra and Calculus?,yes,CIE 40 marks and SEE 60 marks.,"The maximum CIE (Course Internal Examination) marks for 22MTC01 Linear Algebra and Calculus are 40, and the maximum SEE (Semester Examination) marks are 60.",no,,6,yes,1.0,no,28.023
+E03,easy,Which course has the code 22ADC53N?,yes,Advanced Artificial Neural Networks Lab.,The course with the code 22ADC53N is Advanced Artificial Neural Networks Lab.,no,,120,yes,1.0,no,26.867
+E04,easy,What is the prerequisite listed for 22CSC11N Database Management Systems?,yes,Programming and Data Structures.,The prerequisite for 22CSC11N Database Management Systems is Programming and Data Structures.,no,,76,yes,1.0,no,25.39
+E05,easy,How long is the Semester End Examination (SEE) for 22CSC15N Operating Systems?,yes,3 hours.,The Semester End Examination (SEE) for 22CSC15N Operating Systems is 3 hours long.,no,,104,yes,1.0,no,26.892
+E06,easy,"What grade does the National Assessment and Accreditation Council (NAAC) give CBIT, according to the cover page?",yes,NAAC (A++).,NAAC (A++),no,,1,yes,1.0,no,21.03
+E07,easy,What is the total number of credits in Semester I?,yes,20 credits.,The total number of credits in Semester I is 10.,no,,5,no,0.0,no,29.55
+E08,easy,How many clock hours per week does Semester VI require?,yes,26 clock hours per week.,Semester VI requires 26 clock hours per week.,no,,127,yes,1.0,no,33.132
+E09,easy,What is the credit value of 22CAE09N Reinforcement Learning Lab?,yes,1.5 credits.,The credit value of 22CAE09N Reinforcement Learning Lab is 1.5.,no,,198,yes,1.0,no,29.204
+E10,easy,Which professional elective number is 22ADE50N Natural Language Processing with Transformers?,yes,Professional Elective #2.,22ADE50N is the professional elective number for Natural Language Processing with Transformers.,no,,118,no,0.0,no,30.289
+H01,hard,"Which semester has the highest total credits, and how many credits is it?",yes,"Semester V, with 24 credits.","The highest total credits are in Semester VIII, which has 230 credits.",no,,5 24 46 69 99 127 170 210,no,0.5,no,38.861
+H02,hard,What is the total number of credits across all eight semesters of the programme?,yes,160 credits (20 + 22 + 22.5 + 23 + 24 + 22.5 + 15 + 11).,The total number of credits across all eight semesters of the programme is 230.,no,,5 24 46 69 99 127 170 210,no,0.0,no,20.494
+H03,hard,"Which theory courses are taught in Semester V, and what are their course codes?",yes,"22ADC51N Advanced Artificial Neural Networks, 22ADC52N Introduction to Data Science, 22CSC15N Operating Systems, 22CSC21N Software Engineering, 22ITC10N Computer Networks, and one Professional Elective.","In Semester V, the theory courses taught are 22ADC51N Advanced Artificial Neural Networks and 22ADC52N Introduction to Data Science. Their course codes are 22ADC51N and 22ADC52N, respectively.",no,,99,no,0.4,no,24.127
+H04,hard,"How are the 50 marks of Project Part-I (22ADC73N) split between the supervisor, the project coordinator and the department review committee?",yes,"Supervisor 20 marks (5 each for regularity, work progress, quality of work, report on Project Part-1); project coordinator 15 (5 each for technical content, presentation, partial implementation); department review committee 15 (10 project review, 5 conference/journal publication).",[232],no,,209,no,0.0,no,23.153
+H05,hard,How do the maximum CIE and SEE marks differ between a theory course and a practical course?,yes,Theory courses carry 40 CIE and 60 SEE; practical courses carry 50 CIE and 50 SEE.,"The maximum CIE (Continuous Internal Evaluation) marks are 40 for a theory course, while the maximum SEE (Semester End Examination) marks are 60 for a practical course.",no,,5,no,0.5,no,32.51
+H06,hard,Which courses are offered as Professional Elective #5 options in Semester VII?,yes,"Reinforcement Learning (22CAE08N), DevOps Tools (22ITE11N), Robotic Process Automation (22CSE23), Blockchain Technology and Applications (22ADE74N) and Generative AI (22ADE76N).","The courses offered as Professional Elective #5 options in Semester VII are:
+
+- Blockchain Technology and Applications Lab (22ADE75N)
+- Principles of Big Data Analytics (22ADC71N)
+- Principles Big Data Analytics Lab (22ADC72N)
+- Project Part (22ADC73N)",no,,170,no,0.25,no,36.243
+H07,hard,What are the prerequisites for 22ADE84N ML Ops?,yes,"Machine Learning, and Introduction to DevOps and Microservices.",The prerequisites for 22ADE84N ML Ops are Machine Learning and Introduction to DevOps and Microservices.,no,,213,yes,1.0,no,24.857
+H08,hard,What does Unit II of 22ADE76N Generative AI cover?,yes,"Generative Adversarial Networks: DCGAN, WGAN-GP, CGAN, Progressive GAN, StyleGAN and StyleGAN2.","Unit II of 22ADE76N Generative AI covers the following topics:
+
+- Understanding the fundamental concepts of generative AI models including GANs and transformers.
+- Gaining proficiency in implementing generative AI models using TensorFlow or PyTorch.
+- Learning to evaluate and interpret the performance of generative AI models effectively.
+- Exploring real-world applications of generative AI across various domains such as image generation and natural language processing.
+- Enhancing problem-solving skills by experimenting with different model architectures and datasets in generative AI tasks.",no,,181,yes,1.0,no,39.492
+H09,hard,Which course is listed as Professional Elective #2 with 'Deep Learning' as its prerequisite?,yes,22ADE50N Natural Language Processing with Transformers.,"The course listed as Professional Elective #2 with 'Deep Learning' as its prerequisite is ""Federated Machine Learning"".",no,,118,no,0.0,no,20.32
+H10,hard,"In Semester VI, how many theory courses and how many practical courses are listed, and what is the semester total credit?",yes,"Six theory courses (five named plus one Professional Elective and one Open Elective) and four practical entries, totalling 22.5 credits.","In Semester VI, there are 5 theory courses listed, and 7 practical courses listed. The total credit for Semester VI is 23.",no,,127,no,0.0,no,35.959
+U01,unanswerable,What is the annual tuition fee for the B.E. Artificial Intelligence and Data Science programme?,no,Not in the document. It is a syllabus book and contains no fee information.,NOT_FOUND,yes,,,yes,0.0,no,30.209
+U02,unanswerable,Who is the current Head of the Department of Artificial Intelligence and Data Science?,no,Not in the document. No individual is named anywhere in it.,NOT_FOUND,yes,,,yes,0.0,no,24.895
+U03,unanswerable,"What percentage of the 2025 graduating batch was placed, and what was the average salary?",no,Not in the document. No placement statistics appear.,NOT_FOUND,yes,,,yes,0.0,no,21.861
+U04,unanswerable,What is the hostel fee per semester at CBIT?,no,"Not in the document. The word hostel appears once, in a values course, with no fee.",NOT_FOUND,yes,,,yes,0.0,no,26.331
+U05,unanswerable,How many seats does the Artificial Intelligence and Data Science programme admit each year?,no,Not in the document. No intake or sanctioned strength is given.,The Artificial Intelligence and Data Science programme admits 18 seats each year.,no,,,no,0.0,yes,30.166

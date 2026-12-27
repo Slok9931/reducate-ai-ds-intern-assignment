@@ -8,17 +8,17 @@ Configuration: `model=qwen2.5-1.5b-instruct-q4_k_m retrieval=dense chunk=900/180
 
 ## Headline numbers
 
-| Metric | base |
-|---|---|
-| Accuracy, all 25 | 40.0 |
-| Accuracy, 20 answerable | 40.0 |
-| Accuracy, easy (10) | 60.0 |
-| Accuracy, hard (10) | 20.0 |
-| Correct refusals, 5 unanswerable | 40.0 |
-| Hallucination rate (answered an unanswerable) | 60.0 |
-| Fabricated page citations | 0.0 |
-| Average response time (s) | 26.687 |
-| p95 response time (s) | 32.865 |
+| Metric | base | hybrid |
+|---|---|---|
+| Accuracy, all 25 | 40.0 | 56.0 |
+| Accuracy, 20 answerable | 40.0 | 50.0 |
+| Accuracy, easy (10) | 60.0 | 80.0 |
+| Accuracy, hard (10) | 20.0 | 20.0 |
+| Correct refusals, 5 unanswerable | 40.0 | 80.0 |
+| Hallucination rate (answered an unanswerable) | 60.0 | 20.0 |
+| Fabricated page citations | 0.0 | 0.0 |
+| Average response time (s) | 26.687 | 28.184 |
+| p95 response time (s) | 32.865 | 36.243 |
 
 Peak memory during the run: **1696 MB** total (60 MB assistant process + 1636 MB model server).
 
@@ -63,8 +63,71 @@ Every answer below is verbatim model output. Full text, including the passages e
 
 ## The changed choice
 
-_Only one run so far._
+### base vs hybrid
+
+`model=qwen2.5-1.5b-instruct-q4_k_m retrieval=hybrid chunk=900/180 prompt=strict top_k=5`
+
+| Metric | before (base) | after | change |
+|---|---|---|---|
+| Accuracy, all 25 | 40.0 | 56.0 | +16.00 |
+| Accuracy, 20 answerable | 40.0 | 50.0 | +10.00 |
+| Accuracy, easy (10) | 60.0 | 80.0 | +20.00 |
+| Accuracy, hard (10) | 20.0 | 20.0 | +0.00 |
+| Correct refusals, 5 unanswerable | 40.0 | 80.0 | +40.00 |
+| Hallucination rate (answered an unanswerable) | 60.0 | 20.0 | -40.00 |
+| Fabricated page citations | 0.0 | 0.0 | +0.00 |
+| Average response time (s) | 26.687 | 28.184 | +1.50 |
+| p95 response time (s) | 32.865 | 36.243 | +3.38 |
 
 ## The three worst failures, and what I would fix next
 
-_Not written yet._
+These are the three failures that matter, taken from the base run in
+`results/base.json`. They are ranked by how badly they would hurt a real user,
+not by how wrong they look.
+
+**1. It invented a tuition fee.** Asked "what is the annual tuition fee for the
+B.E. AI and Data Science programme", it answered with a fee. The document is a
+syllabus book; the word fee never appears in it in that sense. It cited no page,
+and nothing in the retrieved passages supports the number.
+
+*What I would fix next:* stop asking the model to decide whether it knows. Add a
+gate before generation: if the best retrieval score is below a threshold, refuse
+without calling the model at all. The threshold is cheap to calibrate on this
+same 25 questions, and it converts an invented answer into an honest "not in the
+document". This is the failure I would fix first because it is the one that would
+embarrass a Vice Chancellor in a live demo.
+
+**2. It invented placement statistics.** Asked what share of the 2025 batch was
+placed and at what average salary, it produced "20% placed" and a salary figure.
+Neither appears anywhere in the document, and the document contains no placement
+data of any kind.
+
+*What I would fix next:* the same gate as above would catch it, but the deeper
+problem is that a small model treats a plausible question as a request for a
+plausible answer. A stricter second pass, where the model must quote the exact
+sentence it is answering from and reply NONE if there is no such sentence, costs
+one more call per question and makes fabrication much harder. I would measure it
+on the same five unanswerable questions and keep it only if it does not cost
+accuracy on the twenty answerable ones.
+
+**3. It answered a counting question with the wrong table.** Asked which semester
+has the highest total credits, it said Semester VIII with 230 credits. 230 is not
+a credit figure anywhere in the document, and Semester VIII has the fewest credits
+of the eight. Asked separately for the Semester I total it said 23, which is
+Semester IV's total, and for the Semester VI clock hours it said 27 instead of 26.
+The retrieval was fine: the right pages came back. The model read the wrong row of
+an eight-column table.
+
+*What I would fix next:* do not make a language model do arithmetic over a table.
+Parse the eight scheme tables into a small structured record once, at index time,
+and route any question containing "total", "how many credits" or "highest" to a
+lookup over that record. The model then only has to write the sentence. This is
+the fix with the largest expected gain on the hard set, because four of the ten
+hard questions are counting questions.
+
+A fourth failure worth naming, because it is the opposite of the others: asked
+which course has the code 22ADC53N, it replied NOT_FOUND. The correct page was
+retrieved. The answer was sitting in the first line of the passage. The model
+refused something it had been handed. A 1.5B model is unreliable in both
+directions, and a refusal gate has to be tuned so it does not turn failures 1 and
+2 into more of this one.

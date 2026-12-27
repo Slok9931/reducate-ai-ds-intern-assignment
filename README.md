@@ -77,6 +77,31 @@ The 25 questions (10 easy, 10 hard, 5 the document cannot answer) are in
 appears on the page it claims, so the test set cannot drift away from the
 document.
 
+### What the two runs found
+
+These are the committed results, from a single-core Linux sandbox with 1.9 GB of
+memory running Qwen2.5-1.5B-Instruct, because that is what the machine could
+hold. **They are not laptop numbers, and the shipped default is the 3B model.**
+Run the two commands above on your own machine and every number below is replaced
+by yours.
+
+| Metric | base (dense retrieval) | hybrid (dense + BM25) |
+|---|---|---|
+| Accuracy, all 25 | 40.0% | **56.0%** |
+| Accuracy, 20 answerable | 40.0% | **50.0%** |
+| Accuracy, hard 10 | 20.0% | 20.0% |
+| Correct refusals, 5 unanswerable | 40.0% | **80.0%** |
+| Hallucination rate | 60.0% | **20.0%** |
+| Fabricated page citations | 0.0% | 0.0% |
+| Average response time | 26.7 s | 28.2 s |
+| Peak memory | 1697 MB | 1706 MB |
+
+The one change was retrieval: dense cosine only, then dense plus BM25 fused by
+reciprocal rank. BM25 wins on exact tokens like `22ADC53N` and `22ADE84N`, which
+is where a syllabus lives, so the unanswerable questions stopped being answered
+and accuracy rose 16 points for 1.5 seconds of extra latency. The hard questions
+did not improve at all, and `docs/EVALUATION.md` says why.
+
 Results, the before/after table and the failure analysis are in
 **[docs/EVALUATION.md](docs/EVALUATION.md)**. The same numbers as a spreadsheet:
 `results/evaluation_sheet_*.csv`.
