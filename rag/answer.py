@@ -24,8 +24,13 @@ Answer in at most three sentences and mention the page you used in square
 brackets, like this: [p. 104]. If the document does not cover it, answer from
 your general knowledge."""
 
-CITATION = re.compile(r"\[p\.?\s*(\d+)\]", re.IGNORECASE)
+# Accepts [p. 104], [p. 5, p. 24], (page 104) and [pages 5, 24].
+CITATION = re.compile(r"[\[(]\s*(?:pp?|pages?)\b\.?[^\])]*[\])]", re.IGNORECASE)
 NOT_FOUND = "NOT_FOUND"
+# Small models often decline in their own words instead of the exact token.
+DECLINES = re.compile(
+    r"\b(?:not|n't)\s+(?:\w+\s+){0,2}(?:specified|provided|mentioned|stated|given|available|found"
+    r"|specify|provide|mention|state|contain|include)\b", re.IGNORECASE)
 
 
 def make_embedders(config):
@@ -50,8 +55,15 @@ def build_prompt(question: str, passages: list) -> list:
 
 
 def is_refusal(answer: str) -> bool:
-    head = answer.strip().upper()[:40]
-    return NOT_FOUND in head
+    """True when the assistant declined, by token or in plain words.
+
+    Only the first sentence counts, so an answer that adds a caveat at the
+    end is still an answer.
+    """
+    text = answer.strip()
+    if NOT_FOUND in text.upper()[:40]:
+        return True
+    return bool(DECLINES.search(re.split(r"(?<=[a-z0-9)\]][.!?])\s", text, maxsplit=1)[0]))
 
 
 def answer_question(question: str, retriever, config, embed_query) -> dict:
@@ -68,7 +80,7 @@ def answer_question(question: str, retriever, config, embed_query) -> dict:
         config.chat_base_url, config.chat_model, messages,
         temperature=config.temperature, max_tokens=config.max_tokens)
 
-    cited = sorted({int(p) for p in CITATION.findall(answer)})
+    cited = sorted({int(n) for c in CITATION.findall(answer) for n in re.findall(r"\d+", c)})
     retrieved_pages = sorted({chunk["page"] for _, chunk in passages})
 
     return {

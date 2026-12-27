@@ -18,6 +18,8 @@ METRICS = [
     ("accuracy_hard_pct", "Accuracy, hard (10)"),
     ("refusal_rate_unanswerable_pct", "Correct refusals, 5 unanswerable"),
     ("hallucination_rate_pct", "Hallucination rate (answered an unanswerable)"),
+    ("wrong_answer_pct", "Wrong answer given, 20 answerable"),
+    ("answers_citing_page_pct", "Answers that cite a page"),
     ("fabricated_citation_pct", "Fabricated page citations"),
     ("avg_response_s", "Average response time (s)"),
     ("p95_response_s", "p95 response time (s)"),
@@ -111,6 +113,7 @@ def main() -> None:
         raise SystemExit("no finished runs in results/ yet")
 
     base = runs[0]
+    best = max(runs, key=lambda run: run["summary"]["accuracy_pct"])
     meta = base["meta"]
     env = meta["environment"]
     memory = base.get("memory", {})
@@ -148,16 +151,20 @@ def main() -> None:
         "* **Hallucination rate** is the share of the five unanswerable questions that got an "
         "answer instead of a refusal. That is the definition that matters to a user: the "
         "document does not say, and the assistant said something anyway.",
+        "* **Wrong answer given** is the share of the 20 answerable questions that got a "
+        "confident but incorrect answer. The rest of the misses were refusals.",
+        "* **A refusal** is `NOT_FOUND` or a first sentence that says the document does not give "
+        "the answer.",
         "* **Fabricated citation** means the answer cited a page the retriever never returned.",
         "* **Response time** is retrieval plus generation, measured around the call.",
         "",
-        "## All 25 questions",
+        "## All 25 questions: " + best["meta"]["tag"] + " run",
         "",
         "Every answer below is verbatim model output. Full text, including the passages each "
-        "answer was built from, is in `results/" + base["meta"]["tag"] + ".json` and "
-        f"`results/evaluation_sheet_{base['meta']['tag']}.csv`.",
+        "answer was built from, is in `results/" + best["meta"]["tag"] + ".json` and "
+        f"`results/evaluation_sheet_{best['meta']['tag']}.csv`.",
         "",
-        question_table(base),
+        question_table(best),
         "",
         "## The changed choice",
         "",

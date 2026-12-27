@@ -52,11 +52,7 @@ def main() -> None:
         questions = questions[:args.limit]
 
     state_path = os.path.join(args.results_dir, f"{args.tag}.json")
-    state = {"records": []} if args.reset else load_state(state_path)
-    done = {record["id"] for record in state["records"]}
-    todo = [q for q in questions if q["id"] not in done]
-
-    state["meta"] = {
+    meta = {
         "tag": args.tag,
         "config": cfg.describe(),
         "config_fields": {k: v for k, v in cfg.__dict__.items()},
@@ -69,6 +65,17 @@ def main() -> None:
             "ram_gb": round(psutil.virtual_memory().total / 1e9, 1),
         },
     }
+
+    # Only resume a run that used the same settings on the same machine.
+    # Otherwise old answers would be reported under the new model's name.
+    state = {"records": []} if args.reset else load_state(state_path)
+    if state["records"] and any(state.get("meta", {}).get(key) != meta[key]
+                                for key in ("config_fields", "document_fingerprint", "environment")):
+        print(f"{args.tag}: saved answers came from another setup, starting over")
+        state = {"records": []}
+    state["meta"] = meta
+    done = {record["id"] for record in state["records"]}
+    todo = [q for q in questions if q["id"] not in done]
 
     if not todo:
         print(f"{args.tag}: all {len(state['records'])} questions already answered")

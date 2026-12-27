@@ -5,14 +5,14 @@ page it came from. The language model runs on your own machine. No API key, no
 cloud call, nothing leaves the laptop.
 
 ```
-$ python app.py --ask "How long is the Semester End Examination for 22CSC15N Operating Systems?"
+$ python app.py --ask "What does Unit II of 22ADE76N Generative AI cover?"
 
-The Semester End Examination for 22CSC15N Operating Systems is 3 hours long. [p. 104]
+Unit II of 22ADE76N Generative AI covers Generative Adversarial network (GAN)
+including its introduction, various architectures such as Deep Convolution GAN,
+Wasserstein GAN with Gradient Penalty (WGAN-GP), Conditional GAN (CGAN), and advanced
+models like Progressive GAN, StyleGAN, and StyleGAN2. [p. 181]
 
-Pages used: p. 104
-Passages retrieved:
-  p. 104  score 0.72  22CSC15N OPERATING SYSTEMS Instruction 3 L Hours per Week
-                       Duration of SEE 3 Hours SEE 60 Marks CIE 40 Marks Credits 3 ...
+Pages used: p. 181
 ```
 
 The document is the B.E. (Artificial Intelligence and Data Science) scheme and
@@ -20,9 +20,11 @@ syllabus book from Chaitanya Bharathi Institute of Technology, Hyderabad: 233
 pages, built on the AICTE model curriculum. It is in `data/source.pdf` and is
 public at the URL in `data/SOURCE.md`.
 
-## Run it (about 8 minutes, most of it downloading)
+## Run it (under 10 minutes on a fast connection)
 
-You need Python 3.9+ and [Ollama](https://ollama.com/download).
+You need Python 3.9+ and [Ollama](https://ollama.com/download). Almost all of the time
+is the 2.2 GB model download, so a slow connection takes longer. On a Mac, type
+`python3` wherever this page says `python`.
 
 ```bash
 # 1. the local model server and two small models (~2.2 GB together)
@@ -34,7 +36,7 @@ ollama serve                    # if it is not already running
 git clone <this repo> && cd <this repo>
 python -m pip install -r requirements.txt
 
-# 3. build the search index once (about a minute on a laptop)
+# 3. build the search index once (25 seconds on an M2 MacBook)
 python scripts/build_index.py
 
 # 4. ask questions
@@ -54,7 +56,7 @@ Four files do the real work, and none of them is longer than a page:
 |---|---|---|
 | Read the PDF | `rag/document.py` | One page at a time, so every chunk knows its page. Repeated header and footer lines are dropped first, otherwise half of every chunk is boilerplate. |
 | Chunk | `rag/document.py` | 900-character windows with 180 characters of overlap. A chunk never crosses a page break, because a citation you cannot check is worse than no citation. |
-| Retrieve | `rag/retrieval.py` | Dense cosine similarity over `nomic-embed-text` vectors, top 5. BM25 and a hybrid of the two are also here; they are what the experiment in `docs/EVALUATION.md` compares. |
+| Retrieve | `rag/retrieval.py` | Hybrid search, top 5: `nomic-embed-text` similarity combined with BM25 keyword matching. The experiment in `docs/EVALUATION.md` compares it with similarity search alone. |
 | Answer | `rag/answer.py` | The five passages go to the model with one instruction that matters: answer only from these passages, cite the page in brackets, and reply `NOT_FOUND` if they do not contain the answer. |
 
 The app always prints the retrieved passages next to the answer, so the page is
@@ -66,41 +68,42 @@ batch, so a slow machine can stop and resume without starting over.
 ## Measuring it
 
 ```bash
-python scripts/run_eval.py --tag base        # 25 questions, the shipped setup
-python scripts/run_eval.py --tag hybrid --config hybrid   # one thing changed
+python scripts/run_eval.py --tag base        # 25 questions, similarity search only
+python scripts/run_eval.py --tag hybrid --config hybrid   # one thing changed: the search
 python scripts/make_report.py                # rebuild docs/EVALUATION.md
 ```
 
 The 25 questions (10 easy, 10 hard, 5 the document cannot answer) are in
 `eval/questions.json`, each with the answer I expect and the page it is on.
-`python scripts/verify_questions.py` checks that every expected answer really
-appears on the page it claims, so the test set cannot drift away from the
-document.
+`python scripts/verify_questions.py` checks that the expected facts really appear on
+the page they claim. It skips three questions whose answers need adding up or counting.
 
 ### What the two runs found
 
-These are the committed results, from a single-core Linux sandbox with 1.9 GB of
-memory running Qwen2.5-1.5B-Instruct, because that is what the machine could
-hold. **They are not laptop numbers, and the shipped default is the 3B model.**
-Run the two commands above on your own machine and every number below is replaced
-by yours.
+Measured on a MacBook with an M2 chip and 8 GB of memory, running Qwen2.5 3B. If you
+run the commands above on another machine, they start fresh and replace the results in
+`results/` and `docs/EVALUATION.md` with yours. The table below is typed by hand.
 
-| Metric | base (dense retrieval) | hybrid (dense + BM25) |
+| Metric | base (similarity only) | hybrid (similarity + BM25) |
 |---|---|---|
-| Accuracy, all 25 | 40.0% | **56.0%** |
-| Accuracy, 20 answerable | 40.0% | **50.0%** |
-| Accuracy, hard 10 | 20.0% | 20.0% |
-| Correct refusals, 5 unanswerable | 40.0% | **80.0%** |
-| Hallucination rate | 60.0% | **20.0%** |
-| Fabricated page citations | 0.0% | 0.0% |
-| Average response time | 26.7 s | 28.2 s |
-| Peak memory | 1697 MB | 1706 MB |
+| Accuracy, all 25 | 40% | **60%** |
+| Accuracy, 20 answerable | 25% | **50%** |
+| Accuracy, easy 10 | 30% | **70%** |
+| Accuracy, hard 10 | 20% | **30%** |
+| Wrong answer given, 20 answerable | 40% | **20%** |
+| Made up an answer, 5 unanswerable | 0% | 0% |
+| Cited a page it was never given | 8% | 12% |
+| Average response time | 4.8 s | 3.8 s |
+| Peak memory | 2573 MB | 2550 MB |
 
-The one change was retrieval: dense cosine only, then dense plus BM25 fused by
-reciprocal rank. BM25 wins on exact tokens like `22ADC53N` and `22ADE84N`, which
-is where a syllabus lives, so the unanswerable questions stopped being answered
-and accuracy rose 16 points for 1.5 seconds of extra latency. The hard questions
-did not improve at all, and `docs/EVALUATION.md` says why.
+**The one change was the search method.** A syllabus is full of exact codes such as
+`22ADE76N`. Similarity search blurs them together and keyword search does not. The
+right page was found for 17 of the 20 answerable questions, up from 14, and accuracy
+rose 20 points.
+
+**What it did not fix:** totals inside tables, and page citations. Both are in the
+failure analysis. The speed gap is partly an artefact, because the base run includes
+loading the model. Without the first two questions the averages are 4.2 s and 3.8 s.
 
 Results, the before/after table and the failure analysis are in
 **[docs/EVALUATION.md](docs/EVALUATION.md)**. The same numbers as a spreadsheet:
@@ -137,13 +140,13 @@ preset there is one named experiment.
 * It answers one document at a time. There is no cross-document search.
 * It has no memory between questions.
 * It is not a chat assistant. The prompt is deliberately narrow, and that is
-  the point: narrow is what makes the citations trustworthy.
+  the point: narrow is why it refuses instead of guessing when the document is silent.
 * Retrieval is by text similarity, so a question whose wording shares no words
   with the syllabus can still miss. The failure list in the evaluation says
   where that bites.
 
 ## AI tools
 
-I used AI assistance to write this code and to draft this README, and I ran
-every command in it myself. `docs/TOOLS_AND_TIME.md` says which tools, where,
+I used AI assistance to write this code and to draft this README. The index build and
+both evaluation runs were done on my own laptop. `docs/TOOLS_AND_TIME.md` says which tools, where,
 and how long each part took. I can walk through any file in it live.

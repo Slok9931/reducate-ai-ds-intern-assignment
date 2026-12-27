@@ -38,8 +38,8 @@ class Config:
                 f"prompt={self.prompt_style} top_k={self.top_k}")
 
 
-# The three runs in the report. "base" is the assistant as shipped;
-# the other two change exactly one thing each.
+# "base" is the starting point. Each other preset changes exactly one thing.
+# "hybrid" scored best in docs/EVALUATION.md, so app.py uses it by default.
 PRESETS = {
     "base": Config(),
     "hybrid": Config(retrieval="hybrid"),

@@ -10,7 +10,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from rag import document
-from eval.scoring import normalise
+from eval.scoring import fact_hit, normalise
 
 
 def main() -> None:
@@ -24,10 +24,9 @@ def main() -> None:
         if not question["answerable"] or question.get("derived"):
             continue
         for fact in question["key_facts"]:
-            alternatives = [normalise(a) for a in fact.split("|") if a.strip()]
             found_on = [
                 page for page in question["source_pages"]
-                if any(alt in normalise(pages[page - 1]) for alt in alternatives)
+                if fact_hit(normalise(pages[page - 1]), fact)
             ]
             status = "ok" if found_on else "MISSING"
             if not found_on:

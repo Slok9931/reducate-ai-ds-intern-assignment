@@ -9,53 +9,54 @@
       "source_pages": [
         100
       ],
-      "answer": "The course 22ADC51N Advanced Artificial Neural Networks carries 3 credits.",
+      "answer": "22ADC51N Advanced Artificial Neural Networks carries 3 credits [p. 100].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        100
+      ],
       "retrieved_pages": [
         99,
         100,
         120,
-        164,
         191
       ],
       "passages": [
         {
           "page": 100,
-          "score": 0.0325,
+          "score": 0.0328,
           "text": "22ADC51N\nADVANCED ARTIFICIAL NEURAL NETWORKS\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites: Fundamentals of machine Learning, Python Programming\nThis course aims to:\n1. Understand the fundamentals and history of deep learning and its differentiation from traditional machine\nlearning.\n2. Analyze the working principles of multilayer perceptron\u2019s, backpropagation, and activation functions.\n3. Explore various optimization techniques and regularization methods to improve deep neural networks.\n4. Design and apply Convolutional Neural Networks (CNNs) for image-based tasks.\n5. Understand and implement sequence models like RNNs, LSTMs, and autoencoders for sequential and\nunsupervised tasks.\nUpon completion of this course, students will be able to:\n1. Understand the basic principles and evolution of deep learning and tools like"
         },
         {
-          "page": 99,
-          "score": 0.0313,
-          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
-        },
-        {
           "page": 120,
-          "score": 0.031,
+          "score": 0.0313,
           "text": "22ADC53N\nADVANCED ARTIFICIAL NEURAL NETWORKS LAB\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nPrerequisite: Python Programming\nThis course aims to:\n1. Implement deep learning architectures like perceptron\u2019s, MLPs, and CNNs for classification tasks.\n2. Apply and compare optimization techniques such as SGD, Momentum, and Adam.\n3. Utilize regularization methods like L1, L2, and dropout to enhance model generalization.\n4. Perform hyperparameter tuning using grid or random search to optimize model performance.\n5. Solve real-world problems like image and text classification using deep learning models\nUpon completion of this course, students will be able to:\n1. Design and evaluate deep learning models for binary and multi-class classification.\n2. Optimize models using various gradient-based techniques and analyze their performance.\n3. Apply"
         },
         {
           "page": 191,
-          "score": 0.03,
+          "score": 0.0313,
           "text": "22ECO07\nNEURAL NETWORKS AND FUZZY LOGIC\n(Open Elective#2)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisite: The student should have knowledge on fundamentals of computing.\nThis course aims to:\n1. Study the learning strategies of artificial neural networks and their training algorithms.\n2. Acquire knowledge about associate memory and training algorithms of various associate memory\nnetworks.\n3. Study the fuzzy rule base system, decision making system, different methods of defuzzification and\napplications of fuzzy logic.\nUpon completion of this course, students will be able to:\n1. To differentiate biological system, intelligent systems and the concepts of crisp and fuzzy set theory\n2. To analyze the learning strategies of Artificial Neural networks and learning rules\n3. To understand training algorithms and are able to provide adequate"
         },
         {
-          "page": 164,
-          "score": 0.0265,
-          "text": "22ADC62N\nARTIFICIAL INTELLIGENCE LAB\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\n1. To familiarize with search and game playing strategies.\n2. To learn probabilistic reasoning on uncertain data.\n3. To learn Problem solving with constraints\n4. To learn building AI Agents\n5. To build Speaking bots\nUpon successful completion of the course the students will be able to:\n1. Explore AI tools and platforms to implement intelligent solutions on the cloud.\n2. Design and develop intelligent agents for games and problem-solving scenarios.\n3. Implement classical AI algorithms like A*, MinMax, and Alpha-Beta pruning for search and decision-\nmaking.\n4. Construct and apply Bayesian networks and constraint satisfaction techniques for reasoning under\nuncertainty.\n5. Develop AI-based applications such as puzzle solvers and speech recognizers using real-world"
+          "page": 99,
+          "score": 0.0308,
+          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
+        },
+        {
+          "page": 99,
+          "score": 0.0298,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
         }
       ],
-      "retrieval_s": 0.114,
-      "generation_s": 24.618,
-      "total_s": 24.733,
+      "retrieval_s": 0.084,
+      "generation_s": 3.383,
+      "total_s": 3.466,
       "tokens": {
-        "completion_tokens": 19,
-        "prompt_tokens": 1218,
-        "total_tokens": 1237,
+        "prompt_tokens": 1373,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 525
+        },
+        "completion_tokens": 23,
+        "total_tokens": 1396
       },
       "correct": true,
       "hallucinated": false,
@@ -73,9 +74,11 @@
       "source_pages": [
         6
       ],
-      "answer": "The maximum CIE (Course Internal Examination) marks for 22MTC01 Linear Algebra and Calculus are 40, and the maximum SEE (Semester Examination) marks are 60.",
+      "answer": "The maximum CIE marks for 22MTC01 Linear Algebra and Calculus is 40 [p. 1]. The maximum SEE marks is 60 [p. 1].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        1
+      ],
       "retrieved_pages": [
         6,
         7,
@@ -94,35 +97,35 @@
           "text": "22MTC01\nLINEAR ALGEBRA & CALCULUS\n(AI&DS)\nInstruction 3 L+1T Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 4\n1. To explain the Partial Derivatives and the extreme values of functions of two variables.\n2. To discuss Physical interpretations of scalar and vector functions.\n3. To discuss line, surface and volume integrals.\n4. To explain the concepts of basis, dimension of vector space and matrix representation of a linear\ntransformation.\n5. To explain the solution of the system of linear equations by Matrix Methods.\nCourse Outcomes: Upon completing this course, students will be able to:\n1. Determine the extreme values of functions of two variables.\n2. Apply the vector differential operator to scalar and vector functions\n3. Solve line, surface & volume integrals by Greens, Gauss and Stoke\u2019s theorems.\n4. Determine the basis and dimension of a vector space, compute"
         },
         {
-          "page": 32,
-          "score": 0.0308,
-          "text": "22ITC20N\nDATA STRUCTURES USING C++\nInstruction 2L+1THours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites: Problem Solving and Programming using C (22CSC01N), Problem Solving and Programming\nusing C Lab (22CSC02N)\nCourse Objectives: The objectives of this course are to:\n1. Acquaint with OOP concepts.\n2. Familiarize with the asymptotic analysis of Algorithms.\n3. Learn sorting techniques.\n4. Explore linear and nonlinear data structures.\n5. Introduce pattern-matching algorithms and hashing.\nCourse Outcomes: After completion of the course, students will be able to:\n1. Understand the concepts of OOPs.\n2. Analyse the time complexity of operations on data structures.\n3. Apply sorting techniques, pattern-matching algorithms, and hashing.\n4. Demonstrate operations on linear and nonlinear data structures.\n5. Develop solutions to the problems using linear and"
-        },
-        {
           "page": 7,
-          "score": 0.0295,
+          "score": 0.0312,
           "text": "n, Khanna Publishers, 2017.\n2. Erwin kreyszig, \u201cAdvanced Engineering Mathematics\u201d, 9th Edition, John Wiley & Sons, 2006.\n3. Seymour Lipschutz, \u201cSchaum's Outline of Linear Algebra\u201d, 5th Edition, McGraw Hill, 2013.\n4. Gilbert Strang, \u201cIntroduction to linear algebra\u201d, 5th Edition, Wellesley - Cambridge press, 2016.\nSuggested Reading:\n1. Veera Rajan T., \u201cEngineering Mathematics for first year\u201d, Tata McGraw- Hill, New Delhi, 2008.\n2. R.K. Jain, S.R.K. Iyengar, \u201cAdvanced Engineering Mathematics\u201d, Narosa Publications, 5th edition,\n2016.\n3. D. Poole, \u201cLinear Algebra: A Modern Introduction, 2nd Edition\u201d, Brooks/ Cole, 2005.\n4. Kuldeep Singh, \u201cLinear algebra: step by step\u201d. OUP Oxford, 2013.\nOnline:\nCourse Code Course Name Resource Links\n22MTC01 Linear Algebra and Calculus\n1. https://nptel.ac.in/courses/111104125\n2. https://archive.nptel.ac.in/courses/111/107/111107112/\n(Unit- 1,3,5 and 6)\n3."
         },
         {
+          "page": 32,
+          "score": 0.0296,
+          "text": "22ITC20N\nDATA STRUCTURES USING C++\nInstruction 2L+1THours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites: Problem Solving and Programming using C (22CSC01N), Problem Solving and Programming\nusing C Lab (22CSC02N)\nCourse Objectives: The objectives of this course are to:\n1. Acquaint with OOP concepts.\n2. Familiarize with the asymptotic analysis of Algorithms.\n3. Learn sorting techniques.\n4. Explore linear and nonlinear data structures.\n5. Introduce pattern-matching algorithms and hashing.\nCourse Outcomes: After completion of the course, students will be able to:\n1. Understand the concepts of OOPs.\n2. Analyse the time complexity of operations on data structures.\n3. Apply sorting techniques, pattern-matching algorithms, and hashing.\n4. Demonstrate operations on linear and nonlinear data structures.\n5. Develop solutions to the problems using linear and"
+        },
+        {
           "page": 25,
-          "score": 0.0274,
+          "score": 0.0273,
           "text": "22MTC04\nDIFFERENTIAL EQUATIONS & NUMERICAL METHODS\n(AI&DS)\nInstruction 3 L+1T per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 4\n1. To explain the relevant methods to solve first order differential equations.\n2. To explain the relevant methods to solve higher order differential equations.\n3. To discuss numerical methods to solve algebraic and transcendental equations.\n4. To discuss the interpolation and numerical differentiation.\n5. To discuss convergence and divergence of Infinite series.\nUpon completing this course, students will be able to:\n1. Calculate the solutions of first order linear differential equations.\n2. Calculate the solutions of higher order linear differential equations.\n3. Solve the algebraic, transcendental and system of equations.\n4. Apply interpolation and numerical differentiation techniques for given data.\n5. Test the convergence and divergence"
         }
       ],
-      "retrieval_s": 0.073,
-      "generation_s": 27.949,
-      "total_s": 28.023,
+      "retrieval_s": 0.034,
+      "generation_s": 4.131,
+      "total_s": 4.165,
       "tokens": {
-        "completion_tokens": 44,
         "prompt_tokens": 1262,
-        "total_tokens": 1306,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 484
+        },
+        "completion_tokens": 43,
+        "total_tokens": 1305
       },
       "correct": true,
       "hallucinated": false,
-      "fabricated_citation": false,
+      "fabricated_citation": true,
       "fact_coverage": 1.0,
       "facts_hit": 2,
       "facts_total": 2
@@ -136,53 +139,54 @@
       "source_pages": [
         120
       ],
-      "answer": "The course with the code 22ADC53N is Advanced Artificial Neural Networks Lab.",
+      "answer": "The course with the code 22ADC53N is Advanced Artificial Neural Networks Lab [p. 99].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        99
+      ],
       "retrieved_pages": [
         38,
+        48,
         65,
-        99,
-        120,
-        204
+        99
       ],
       "passages": [
         {
+          "page": 48,
+          "score": 0.0301,
+          "text": "2014.\n3. S.C.Gupta, V.K.Kapoor, \u201cFundamentals of Applied Statistics\u201d, Sultan Chand and Sons, 2014.\nOnline Resources:\nCourse\nCode Course Name Resource Links\n22MTC07\nMathematical\nand Statistical\nFoundation\n1. 2. https://archive.nptel.ac.in/courses/110/107/110107114/\n3. https://archive.nptel.ac.in/courses/111/101/111101137/\n(Week 1,2,4,5 &7)"
+        },
+        {
+          "page": 99,
+          "score": 0.0291,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
+        },
+        {
+          "page": 99,
+          "score": 0.0282,
+          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
+        },
+        {
           "page": 65,
-          "score": 0.0299,
+          "score": 0.027,
           "text": "Chaitanya Bharathi Institute of Technology\n22ADC33N\nCOMPETITIVE PROGRAMMING\nInstruction 2P Hours per week\nDuration of SEE -\nSEE -\nCIE 50 Marks\nCredits 1\nCOURSE OBJECTIVES:\n1. Introduce the fundamentals of competitive programming and online coding platforms.\n2. Equip students with skills for efficient input/output operations and core programming constructs.\n3. Provide a strong foundation in data structures and algorithmic problem-solving techniques.\n4. Enable application of advanced algorithms such as divide and conquer, backtracking, dynamic\nProgramming, and greedy methods.\n5. Develop the ability to solve real-time programming challenges using optimal and efficient code.\nCOURSE OUTCOMES:\nAfter completion of the course, students will be able to:\n1. Identify suitable algorithms and data structures for solving computational problems.\n2. Apply basic and advanced problem-solving strategies"
         },
         {
           "page": 38,
           "score": 0.0164,
           "text": "22ITC21N\nDATA STRUCTURES USING C++ LAB\nInstruction 2P Hours per week\nDuration of Semester End Examination 3Hours\nSemester End Examination 50Marks\nCIE 50Marks\nCredits 1\nPrerequisites: Problem Solving and Programming using C (22CSC01N), Problem Solving and Programming\nusing C Lab (22CSC02N)\nCourse Objectives: The objectives of this course are to:\n1. Acquaint with OOP concepts.\n2. Learn sorting techniques.\n3. Explore linear and nonlinear data structures.\n4. Introduce pattern-matching algorithms\n5. Explain hashing and Collision handling.\nCourse Outcomes: After completion of the course, students will be able to:\n1. Practice the concepts of OOPs.\n2. Define ADT for linear and nonlinear Data Structures.\n3. Apply sorting techniques, pattern matching algorithm, and hashing.\n4. Demonstrate standard operations on linear and nonlinear data structures.\n5. Develop solutions to the problems using"
-        },
-        {
-          "page": 99,
-          "score": 0.0164,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
-        },
-        {
-          "page": 204,
-          "score": 0.0161,
-          "text": "22ADE75N\nBLOCKCHAIN TECHNOLOGY AND APPLICATIONS LAB\n(Professional Elective #5 Lab)\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nThis course aims to:\n1. Understand the core principles of Blockchain Technology.\n2. Explore the role of Ethereum in the blockchain ecosystem.\n3. Introduce the basics of Solidity Programming used for developing blockchain applications.\n4. Explore the development Environment used for smart contract development.\n5. Examine the Key Features of Hyperledger Fabric.\nUpon successful completion of this course, students will be able to:\n1. Explore the working of blockchain fundamentals such as cryptography and distributed computing.\n2. Implement smart contract on the Ethereum blockchain.\n3. Build smart contracts using Solidity programming language.\n4. Develop a DApp using smart contracts.\n5. Analyze Hyperledger fabric.\nList"
-        },
-        {
-          "page": 120,
-          "score": 0.0161,
-          "text": "22ADC53N\nADVANCED ARTIFICIAL NEURAL NETWORKS LAB\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nPrerequisite: Python Programming\nThis course aims to:\n1. Implement deep learning architectures like perceptron\u2019s, MLPs, and CNNs for classification tasks.\n2. Apply and compare optimization techniques such as SGD, Momentum, and Adam.\n3. Utilize regularization methods like L1, L2, and dropout to enhance model generalization.\n4. Perform hyperparameter tuning using grid or random search to optimize model performance.\n5. Solve real-world problems like image and text classification using deep learning models\nUpon completion of this course, students will be able to:\n1. Design and evaluate deep learning models for binary and multi-class classification.\n2. Optimize models using various gradient-based techniques and analyze their performance.\n3. Apply"
         }
       ],
-      "retrieval_s": 0.049,
-      "generation_s": 26.818,
-      "total_s": 26.867,
+      "retrieval_s": 0.108,
+      "generation_s": 4.349,
+      "total_s": 4.457,
       "tokens": {
-        "completion_tokens": 20,
-        "prompt_tokens": 1315,
-        "total_tokens": 1335,
+        "prompt_tokens": 1312,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 108
+        },
+        "completion_tokens": 26,
+        "total_tokens": 1338
       },
       "correct": true,
       "hallucinated": false,
@@ -200,9 +204,11 @@
       "source_pages": [
         76
       ],
-      "answer": "The prerequisite for 22CSC11N Database Management Systems is Programming and Data Structures.",
+      "answer": "The prerequisite for 22CSC11N Database Management Systems is Programming and Data Structures. [p. 1]",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        1
+      ],
       "retrieved_pages": [
         69,
         76,
@@ -228,29 +234,29 @@
         },
         {
           "page": 106,
-          "score": 0.0308,
+          "score": 0.0312,
           "text": "22CSC21N\nSOFTWARE ENGINEERING\nInstruction 3 L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisite: Object-oriented programming, Programming for problem-solving, database management\nsystems.\nThis course aims to:\n1. Understand the Software Engineering Practice and Process Models.\n2. Understand Design Engineering and Project Management in Software Development.\n3. Understand the importance of testing in software development and study various testing strategies and\nsoftware quality metrics.\n4.\nUpon completion of this course, students will be able to:\n1. Acquire a working knowledge of software processes and models for each phase of software\ndevelopment.\n2. Understand the agile Software process models and demonstrate the skills necessary to specify the\nrequirements.\n3. Recall the modelling concepts and estimate the cost of software using empirical models.\n4."
         },
         {
           "page": 69,
-          "score": 0.0304,
+          "score": 0.031,
           "text": "ive \u2013 I 3 - 3 40 60 3\n5. 22CSC11N Data Base Management Systems 3 - 3 40 60 3\n6. 22MBC01 Engineering Economics and Accountancy 3 - 3 40 60 3\n7. 22CEM01 Environmental Science 2 - 2 - 50 Non- Credit\nPRACTICAL\n8. 22ITC09N Enterprise Application Development lab - 3 3 50 50 1.5\n9. 22CSC13N Database Management Systems Lab - 3 3 50 50 1.5\n10. 22ADC42N Fundamentals of Machine Learning Lab - 3 3 50 50 1.5\n12. 22ADU01 Upskill Certification Course-I 60 Hours - - 0.5\nTOTAL 20 9 410 560 23\nClock Hours per week: 29\nProfessional\nElective #1\nDigital Image\nProcessing\n(22ADE43N)\nModern Mobile\nApplication\nDevelopment\n(22ITE04)\nFormal Language\nTheory and\nCompiler Design\n(22ADE44N)\nData\nWarehousing\n(22ADE45N)\nPrinciples of\nProgramming\nLanguages\n(22ADE46N)"
         }
       ],
-      "retrieval_s": 0.078,
-      "generation_s": 25.312,
-      "total_s": 25.39,
+      "retrieval_s": 0.054,
+      "generation_s": 2.215,
+      "total_s": 2.269,
       "tokens": {
-        "completion_tokens": 21,
         "prompt_tokens": 1256,
-        "total_tokens": 1277,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 900
+        },
+        "completion_tokens": 27,
+        "total_tokens": 1283
       },
       "correct": true,
       "hallucinated": false,
-      "fabricated_citation": false,
+      "fabricated_citation": true,
       "fact_coverage": 1.0,
       "facts_hit": 1,
       "facts_total": 1
@@ -264,15 +270,17 @@
       "source_pages": [
         104
       ],
-      "answer": "The Semester End Examination (SEE) for 22CSC15N Operating Systems is 3 hours long.",
+      "answer": "The Semester End Examination (SEE) for 22CSC15N Operating Systems is 3 Hours [p. 104].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        104
+      ],
       "retrieved_pages": [
         27,
         34,
         38,
         104,
-        127
+        210
       ],
       "passages": [
         {
@@ -282,35 +290,35 @@
         },
         {
           "page": 34,
-          "score": 0.0305,
+          "score": 0.0308,
           "text": "22CYC02\nCHEMISTRY LAB\nInstruction: 3P Hours per Week\nDuration of Semester End Examination: 3 Hours\nSemester End Examination: 50 Marks\nContinuous Internal Evaluation: 50 Marks\nCredits: 1.5\nCourse Objectives\nThis course aims to\n1. Impart fundamental knowledge in handling the equipment/glassware and chemicals in chemistry\nlaboratory.\n2. Provide the knowledge in both qualitative and quantitative chemical analysis\n3. Get familiarized with the principles of volumetric analysis\n4. Understand & use the various instrumental methods to analyse the chemical compounds\n5. Interpret the theoretical concepts in the preparation of new materials like drugs and polymers.\nCourse Outcomes\nAt the end of the course student will be able to:\n1. Identify the basic chemical methods to analyse the substances quantitatively & qualitatively.\n2. Estimate the amount of chemical substances by volumetric analysis.\n3."
         },
         {
-          "page": 127,
-          "score": 0.0296,
-          "text": "Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nProfessional\nElective #3\nImage and Video\nAnalytics\n(22ADE63N)\nScalable web\nApplication\nDevelopment\n(22ITE10)\nIntroduction to\nUAV Systems\n(22ADE64N)\nCyber Security\nEssentials\n(22ITE23)\nSocial Network\nAnalytics\n(22ADE65N)\nProfessional\nElective #4\nUser Interface and\nUser Experience\nDesign (22CSE08)\nHigh\nPerformance\nComputing\n(22CSE09N)\nServerless\nComputing\n(22ITE17)\nEthical Hacking\n(22CIE07)\nData Engineering\n(22ADE66N)\nOpen\nElective #1\nBioterrorism and\nNational Security\n(22BTO03)\nFundamentals of\nQuantum\nComputing\n(22MTO01)\nTechnical Writing\nSkills"
-        },
-        {
           "page": 27,
-          "score": 0.0294,
+          "score": 0.0299,
           "text": "22CYC01\nCHEMISTRY\nInstruction: 3L Hours per Week\nDuration of Semester End Examination: 3 Hours\nSemester End Examination: 60 Marks\nContinuous Internal Evaluation: 40 Marks\nCredits: 3\nCourse Objectives\nThis course aims to\n1. Develop the concepts of chemical bonding and chemical kinetics\n2. Provide conceptual knowledge about spontaneity terms of thermodynamics and applications of\nelectrochemical cell & batteries.\n3. Give an insight of stereochemistry and various types of organic reactions\n4. Impart theoretical knowledge, determination & softening of water in domestic & industrial use.\n5. Acquire the knowledge on Polymers, nanomaterial\u2019s and basic drugs of modern chemistry.\nCourse Outcomes\nAt the end of the course student will be able to:\n1. Identify the bond order & magnetic properties of various molecules and rate of chemical reactions.\n2. Discuss the properties using thermodynamic"
         },
         {
           "page": 38,
-          "score": 0.029,
+          "score": 0.0298,
           "text": "22ITC21N\nDATA STRUCTURES USING C++ LAB\nInstruction 2P Hours per week\nDuration of Semester End Examination 3Hours\nSemester End Examination 50Marks\nCIE 50Marks\nCredits 1\nPrerequisites: Problem Solving and Programming using C (22CSC01N), Problem Solving and Programming\nusing C Lab (22CSC02N)\nCourse Objectives: The objectives of this course are to:\n1. Acquaint with OOP concepts.\n2. Learn sorting techniques.\n3. Explore linear and nonlinear data structures.\n4. Introduce pattern-matching algorithms\n5. Explain hashing and Collision handling.\nCourse Outcomes: After completion of the course, students will be able to:\n1. Practice the concepts of OOPs.\n2. Define ADT for linear and nonlinear Data Structures.\n3. Apply sorting techniques, pattern matching algorithm, and hashing.\n4. Demonstrate standard operations on linear and nonlinear data structures.\n5. Develop solutions to the problems using"
+        },
+        {
+          "page": 210,
+          "score": 0.0291,
+          "text": "uation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies and\nInnovation\n(22MEO05)\nStrategic\nEntrepreneurship\n(22MBO02)\nIndian\nTraditional\nKnowledge\n(22EGO03)\nProfessional\nElective #6 Explainable AI (22ADE83N)\nML Ops\n(22ADE84N)\nHealthcare\nAnalytics\n(22ADE85N)\nAI and Cyber\nForensics\n(22ADE86N)\nImmersive\nTechnologies\n(22CIE24)"
         }
       ],
-      "retrieval_s": 0.061,
-      "generation_s": 26.831,
-      "total_s": 26.892,
+      "retrieval_s": 0.028,
+      "generation_s": 3.774,
+      "total_s": 3.802,
       "tokens": {
-        "completion_tokens": 25,
-        "prompt_tokens": 1298,
-        "total_tokens": 1323,
+        "prompt_tokens": 1144,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 304
+        },
+        "completion_tokens": 31,
+        "total_tokens": 1175
       },
       "correct": true,
       "hallucinated": false,
@@ -328,15 +336,15 @@
       "source_pages": [
         1
       ],
-      "answer": "NAAC (A++)",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
         1,
         60,
         68,
         195,
-        231
+        233
       ],
       "passages": [
         {
@@ -346,7 +354,7 @@
         },
         {
           "page": 68,
-          "score": 0.0306,
+          "score": 0.0315,
           "text": "\u2022 Variety and relevance of learning experience\n\u2022 Practical applications, relationships with basic theory and concepts taught in the course\nEvaluation of Internship: The internship of the students will be evaluated in three stages:\na. Evaluation by the Industry ( in the scale of 1 to 10 where 1-Unsatisfactory; 10-Excellent)\nb. Evaluation by faculty Mentor on the basis of site visit(s) or periodic communication (15\nmarks)\nc. Evaluation through seminar presentation/Viva-Voce at the Institute(This can be reflected\nthrough marks assigned by Faculty Mentor (25 marks)\nFor further details regarding templates, assessment guidelines please refer to the document from page\nnumber 16 onwards available at: https://www.cbit.ac.in/wp-content/uploads/2019/04/R22-Rules-\nwith-internship-guidelines-10-11-2022..pdf"
         },
         {
@@ -355,9 +363,9 @@
           "text": "er RUBRCCS\nASSESSMENT:\nThis is a compulsory credit course. The assessment is to provide a fair state of development of the student, so\nparticipation in classroom discussions, self- assessment, peer assessment etc. will be used in evaluation.\nEXAMPLE:\nModule-1: 10 M\nModule -2: 10 M\nModule- 3: 10 M\nModule-4: 10 M\nAttendance & Attitude: 10 M\nThe overall pass percentage is 50%. In case the student fails, he/she must repeat the course.\nTEXTBOOKS\n1. \u201cA Foundation Course in Human Values and Professional Ethics\u201d by R R Gaur, R Asthana, G P Bagaria,\n2nd Revised Edition, Excel Books, New Delhi, 2022.\n2. \u201cTeacher\u2019s Manual for A Foundation Course in Human Values and Professional Ethics\u201d by R R Gaur, R\nAsthana, G P Bagaria, 2nd Revised Edition, Excel Books, New Delhi, 2022.\nREFERENCE BOOKS\n1. Jeevan Vidya: Ek Parichaya, A Nagaraj, Jeevan Vidya Prakashan, Amarkantak, 1999.\n2. Human Values, A.N."
         },
         {
-          "page": 231,
+          "page": 233,
           "score": 0.0159,
-          "text": "e (3) faculty members and are\nbased on oral and written presentations as well as their involvement in the discussions during\nthe oral presentation.\nNote: Topic of the seminar shall be preferably from any peer reviewed recent journal publications.\nGuidelines for awarding marks\nS. No. Description Max Marks\n1. Contents and Relevance 10\n2. Presentation Skills 10\n3. Preparation of PPT slides 05\n4. Questions and Answers 05\n5. Report in a prescribed format 20"
+          "text": "Guidelines for awarding marks in CIE: (Max. Marks: 100)\nEvaluation by Max. Marks Evaluation Criteria / Parameter\nDepartment\nReview\nCommittee\n10 Review 1\n15 Review 2\n25 Submission\nSupervisor\n10 Regularity and Punctuality\n10 Work Progress\n10 Quality of the work which may lead to\npublications\n10 Report Preparation\n10 Analytical / Programming / Experimental Skills\nGuidelines for awarding marks in SEE: (Max. Marks: 100)\nEvaluation by Max. Marks Evaluation Criteria / Parameter\nExternal and\nInternal\nExaminers\n20 PowerPoint Presentation\n40 Thesis Evaluation\nQuality of the project\n\u25cf Innovations\n\u25cf Applications\n\u25cf Live Research Projects\n\u25cf Scope for future study\n\u25cf Application to society\n20 Viva-Voce"
         },
         {
           "page": 60,
@@ -365,22 +373,22 @@
           "text": "Chaitanya Bharathi Institute of Technology\nUnit-III\nUnion Government and its Administration Federalism: Division of legislative and financial powers between\nthe Union and the State. Union Executive: Role and position of President, Prime Minister and Council of\nMinisters. Emergency Provisions: National Emergency, Constitutional Emergency and Financial Emergency.\nUnit-IV\nUnion Legislature and Judiciary\nUnion Legislature: Parliament of India-Composition and functions of Parliament, and Parliamentary\nCommittees. Union Judiciary: Supreme Court of India-Composition and Functions.\nUnit-V\nLocal Self Governments\nRural Local Governments: Zilla Parishad- CEO and functions of Zilla Parishad, Mandal Parishad- Role of\nElected and Officials, Gram Panchayat- Sarpanch, Secretary and Gram Sabha. Urban Local Governments:\nStructure and functions of Municipalities and Municipal Corporations. District"
         }
       ],
-      "retrieval_s": 0.065,
-      "generation_s": 20.966,
-      "total_s": 21.03,
+      "retrieval_s": 0.037,
+      "generation_s": 2.779,
+      "total_s": 2.816,
       "tokens": {
-        "completion_tokens": 6,
-        "prompt_tokens": 1110,
-        "total_tokens": 1116,
+        "prompt_tokens": 1182,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 294
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1185
       },
-      "correct": true,
+      "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 1.0,
-      "facts_hit": 1,
+      "fact_coverage": 0.0,
+      "facts_hit": 0,
       "facts_total": 1
     },
     {
@@ -392,20 +400,27 @@
       "source_pages": [
         5
       ],
-      "answer": "The total number of credits in Semester I is 10.",
+      "answer": "The total number of credits in Semester I is 10 [p. 1].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        1
+      ],
       "retrieved_pages": [
-        24,
         27,
+        47,
         127,
         170,
         210
       ],
       "passages": [
         {
-          "page": 210,
+          "page": 170,
           "score": 0.0308,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
+        },
+        {
+          "page": 210,
+          "score": 0.0306,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
         },
         {
@@ -414,35 +429,30 @@
           "text": "22CYC01\nCHEMISTRY\nInstruction: 3L Hours per Week\nDuration of Semester End Examination: 3 Hours\nSemester End Examination: 60 Marks\nContinuous Internal Evaluation: 40 Marks\nCredits: 3\nCourse Objectives\nThis course aims to\n1. Develop the concepts of chemical bonding and chemical kinetics\n2. Provide conceptual knowledge about spontaneity terms of thermodynamics and applications of\nelectrochemical cell & batteries.\n3. Give an insight of stereochemistry and various types of organic reactions\n4. Impart theoretical knowledge, determination & softening of water in domestic & industrial use.\n5. Acquire the knowledge on Polymers, nanomaterial\u2019s and basic drugs of modern chemistry.\nCourse Outcomes\nAt the end of the course student will be able to:\n1. Identify the bond order & magnetic properties of various molecules and rate of chemical reactions.\n2. Discuss the properties using thermodynamic"
         },
         {
-          "page": 170,
-          "score": 0.0298,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
+          "page": 47,
+          "score": 0.0291,
+          "text": "22MTC07\nMATHEMATICAL AND STATISTICAL FOUNDATIONS\nInstruction 3 L Hours per week\nDuration of Semester End Examination 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites:\n1. Able to learn and Analysing data in using statistical tools.\n2. Able to fit the hypothetical data using probability distribution.\n3. Able to fit the random data using distribution function.\n4. Able to understand the data using the testing of Hypothesis.\n5. Able to understand the basic concepts of the Number Theory for data security.\n6.\nCourse Outcomes: Upon successful completion of this course, students will be able to:\n1. Apply the statistical averages for identifying behaviour of the data.\n2. Analyse the data using probabilistic models.\n3. Apply the probability function to characterise the random phenomenon.\n4. Analyse data using different methods of hypothesis testing.\n5. Apply the number theory concept to"
         },
         {
           "page": 127,
-          "score": 0.0297,
+          "score": 0.029,
           "text": "Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nProfessional\nElective #3\nImage and Video\nAnalytics\n(22ADE63N)\nScalable web\nApplication\nDevelopment\n(22ITE10)\nIntroduction to\nUAV Systems\n(22ADE64N)\nCyber Security\nEssentials\n(22ITE23)\nSocial Network\nAnalytics\n(22ADE65N)\nProfessional\nElective #4\nUser Interface and\nUser Experience\nDesign (22CSE08)\nHigh\nPerformance\nComputing\n(22CSE09N)\nServerless\nComputing\n(22ITE17)\nEthical Hacking\n(22CIE07)\nData Engineering\n(22ADE66N)\nOpen\nElective #1\nBioterrorism and\nNational Security\n(22BTO03)\nFundamentals of\nQuantum\nComputing\n(22MTO01)\nTechnical Writing\nSkills"
-        },
-        {
-          "page": 24,
-          "score": 0.0295,
-          "text": "50 1\n8 22MEC37N Robotics & Drones Lab - 1 3 - 100 - 2.5\n9 22EEC02 Basic Electrical Engineering Lab - - 2 3 50 50 1\n10 22ADC05N Python Programming Lab - 1 2 3 50 50 2\nTOTAL 10 5 14 510 440 22\nClock Hours per week : 29\nL: Lecture D: Drawing CIE - Continuous Internal Evaluation\nT: Tutorial P: Practical/Project Seminar/Dissertation SEE: Semester End Examination"
         }
       ],
-      "retrieval_s": 0.057,
-      "generation_s": 29.492,
-      "total_s": 29.55,
+      "retrieval_s": 0.02,
+      "generation_s": 4.858,
+      "total_s": 4.878,
       "tokens": {
-        "completion_tokens": 14,
-        "prompt_tokens": 1495,
-        "total_tokens": 1509,
+        "prompt_tokens": 1546,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 109
+        },
+        "completion_tokens": 19,
+        "total_tokens": 1565
       },
       "correct": false,
       "hallucinated": false,
-      "fabricated_citation": false,
+      "fabricated_citation": true,
       "fact_coverage": 0.0,
       "facts_hit": 0,
       "facts_total": 1
@@ -456,11 +466,12 @@
       "source_pages": [
         127
       ],
-      "answer": "Semester VI requires 26 clock hours per week.",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
         5,
+        24,
         127,
         170,
         210
@@ -472,42 +483,42 @@
           "text": "mming using C Lab - - 3 3 50 50 1.5\n8 22MEC01N Engineering Graphics - 1 3 3 50 50 2.5\n9 22MEC38N Digital Fabrication Workshop - - 3 3 50 50 1.5\nTOTAL 10 3 14 410 490 20\nClock Hours Per Week: 27\nL: Lecture D: Drawing CIE - Continuous Internal Evaluation\nT: Tutorial P: Practical SEE: Semester End Examination"
         },
         {
-          "page": 127,
+          "page": 24,
           "score": 0.0308,
+          "text": "50 1\n8 22MEC37N Robotics & Drones Lab - 1 3 - 100 - 2.5\n9 22EEC02 Basic Electrical Engineering Lab - - 2 3 50 50 1\n10 22ADC05N Python Programming Lab - 1 2 3 50 50 2\nTOTAL 10 5 14 510 440 22\nClock Hours per week : 29\nL: Lecture D: Drawing CIE - Continuous Internal Evaluation\nT: Tutorial P: Practical/Project Seminar/Dissertation SEE: Semester End Examination"
+        },
+        {
+          "page": 127,
+          "score": 0.0306,
           "text": "Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nProfessional\nElective #3\nImage and Video\nAnalytics\n(22ADE63N)\nScalable web\nApplication\nDevelopment\n(22ITE10)\nIntroduction to\nUAV Systems\n(22ADE64N)\nCyber Security\nEssentials\n(22ITE23)\nSocial Network\nAnalytics\n(22ADE65N)\nProfessional\nElective #4\nUser Interface and\nUser Experience\nDesign (22CSE08)\nHigh\nPerformance\nComputing\n(22CSE09N)\nServerless\nComputing\n(22ITE17)\nEthical Hacking\n(22CIE07)\nData Engineering\n(22ADE66N)\nOpen\nElective #1\nBioterrorism and\nNational Security\n(22BTO03)\nFundamentals of\nQuantum\nComputing\n(22MTO01)\nTechnical Writing\nSkills"
         },
         {
-          "page": 210,
-          "score": 0.0302,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
-        },
-        {
-          "page": 127,
-          "score": 0.0301,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
-        },
-        {
           "page": 170,
-          "score": 0.0301,
+          "score": 0.0306,
           "text": "Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End Examination\nProfessional\nElective #5\nReinforcement\nLearning\n(22CAE08N)\nDevOps Tools\n(22ITE11N)\nRobotic Process\nAutomation\n(22CSE23)\nBlockchain\nTechnology and\nApplications\n(22ADE74N)\nGenerative AI\n(22ADE76N)\nProfessional\nElective #5\nLab\nReinforcement\nLearning Lab\n(22CAE09N)\nDevOps Tools\nLab\n(22ITE12N)\nRobotic Process\nAutomation lab\n(22CSE24)\nBlockchain\nTechnology and\nApplications lab\n(22ADE75N)\nGenerative AI\nLab\n(22ADE77N)\nOpen\nElective #2\nInfrastructure for\nSmart Cities\n(22CEO01)\nIntelligent\nTransportation\nSystems\n(22CEO05)\nFundamentals\nof Electrical\nVehicles\n(22EEO07)\nPrinciples of\nDesign\nThinking\n(22MEO01)\nNeural\nNetworks &\nFuzzy Logic\n(22ECO07)"
+        },
+        {
+          "page": 210,
+          "score": 0.0304,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
         }
       ],
-      "retrieval_s": 0.047,
-      "generation_s": 33.085,
-      "total_s": 33.132,
+      "retrieval_s": 0.052,
+      "generation_s": 4.071,
+      "total_s": 4.123,
       "tokens": {
-        "completion_tokens": 13,
-        "prompt_tokens": 1647,
-        "total_tokens": 1660,
+        "prompt_tokens": 1394,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 108
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1397
       },
-      "correct": true,
+      "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 1.0,
-      "facts_hit": 1,
+      "fact_coverage": 0.0,
+      "facts_hit": 0,
       "facts_total": 1
     },
     {
@@ -519,15 +530,17 @@
       "source_pages": [
         198
       ],
-      "answer": "The credit value of 22CAE09N Reinforcement Learning Lab is 1.5.",
+      "answer": "The credit value of 22CAE09N Reinforcement Learning Lab is 1.5 [p. 198].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        198
+      ],
       "retrieved_pages": [
+        40,
         69,
         170,
         173,
-        198,
-        204
+        198
       ],
       "passages": [
         {
@@ -542,30 +555,30 @@
         },
         {
           "page": 173,
-          "score": 0.0299,
+          "score": 0.0308,
           "text": "22CAE08N\nREINFORCEMENT LEARNING\n(Professional Elective#5)\nInstruction 3L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites: Probability and Statistics, Machine Learning, Data Structures\n1. To Understand the fundamental principles of Reinforcement Learning and MDP Process\n2. To Analyze Monte Carlo Methods and Temporal-Difference learning techniques.\n3. Evaluate the use of Eligibility Traces in reinforcement learning through case studies\nCourse Outcomes: After completion of the course, students will be able to\n1. Acquire the fundamental concepts of Reinforcement Learning.\n2. Apply the concepts of Finite Markov Decision Process to solve the complex problems.\n3. Analyze and evaluate the effectiveness of Monte Carlo methods and On/Off Policy\nmethods\n4. Analyze and apply Temporal Difference Learning for real world problems.\n5. Evaluate eligibility traces"
         },
         {
           "page": 69,
-          "score": 0.0282,
+          "score": 0.0273,
           "text": "ive \u2013 I 3 - 3 40 60 3\n5. 22CSC11N Data Base Management Systems 3 - 3 40 60 3\n6. 22MBC01 Engineering Economics and Accountancy 3 - 3 40 60 3\n7. 22CEM01 Environmental Science 2 - 2 - 50 Non- Credit\nPRACTICAL\n8. 22ITC09N Enterprise Application Development lab - 3 3 50 50 1.5\n9. 22CSC13N Database Management Systems Lab - 3 3 50 50 1.5\n10. 22ADC42N Fundamentals of Machine Learning Lab - 3 3 50 50 1.5\n12. 22ADU01 Upskill Certification Course-I 60 Hours - - 0.5\nTOTAL 20 9 410 560 23\nClock Hours per week: 29\nProfessional\nElective #1\nDigital Image\nProcessing\n(22ADE43N)\nModern Mobile\nApplication\nDevelopment\n(22ITE04)\nFormal Language\nTheory and\nCompiler Design\n(22ADE44N)\nData\nWarehousing\n(22ADE45N)\nPrinciples of\nProgramming\nLanguages\n(22ADE46N)"
         },
         {
-          "page": 204,
-          "score": 0.0159,
-          "text": "22ADE75N\nBLOCKCHAIN TECHNOLOGY AND APPLICATIONS LAB\n(Professional Elective #5 Lab)\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nThis course aims to:\n1. Understand the core principles of Blockchain Technology.\n2. Explore the role of Ethereum in the blockchain ecosystem.\n3. Introduce the basics of Solidity Programming used for developing blockchain applications.\n4. Explore the development Environment used for smart contract development.\n5. Examine the Key Features of Hyperledger Fabric.\nUpon successful completion of this course, students will be able to:\n1. Explore the working of blockchain fundamentals such as cryptography and distributed computing.\n2. Implement smart contract on the Ethereum blockchain.\n3. Build smart contracts using Solidity programming language.\n4. Develop a DApp using smart contracts.\n5. Analyze Hyperledger fabric.\nList"
+          "page": 40,
+          "score": 0.0255,
+          "text": "22MEC37N\nROBOTICS AND DRONES LAB\nInstruction 1T + 3P Hours per week\nDuration of SEE -\nSEE -\nCIE 100 Marks\nCredits 2.5\nPrerequisite: Nil\nThe objectives of this course are to:\n1. To develop a thorough understanding of various autonomous robot structures\n2. To gain expertise in working with various sensors and gain the ability to interface sensors with\nmicrocontrollers, read data, and seamlessly integrate them into robotics applications.\n3. To acquire proficiency in understanding different types of motors, motor drivers, develop the skills to\ninterface motors with microcontrollers, motors and construct two-wheel robots with controlled movements.\n4. To attain proficiency in utilizing OpenCV for advanced image processing tasks master techniques such as\nRGB value extraction, creating colored shapes, and extracting Regions of Interest (ROI) from images.\n5. To develop a thorough understanding"
         }
       ],
-      "retrieval_s": 0.065,
-      "generation_s": 29.139,
-      "total_s": 29.204,
+      "retrieval_s": 0.054,
+      "generation_s": 2.898,
+      "total_s": 2.951,
       "tokens": {
-        "completion_tokens": 23,
-        "prompt_tokens": 1417,
-        "total_tokens": 1440,
+        "prompt_tokens": 1411,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 856
+        },
+        "completion_tokens": 30,
+        "total_tokens": 1441
       },
       "correct": true,
       "hallucinated": false,
@@ -583,14 +596,16 @@
       "source_pages": [
         118
       ],
-      "answer": "22ADE50N is the professional elective number for Natural Language Processing with Transformers.",
+      "answer": "[1] (page 118)\n22ADE50N\nNatural Language Processing with Transformers\nProfessional Elective#2",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        118
+      ],
       "retrieved_pages": [
         69,
         99,
         118,
-        170,
+        119,
         206
       ],
       "passages": [
@@ -606,36 +621,36 @@
         },
         {
           "page": 206,
-          "score": 0.0313,
+          "score": 0.0317,
           "text": "22ADE77N\nGENERATIVE AI LAB\n(Professional Elective#5 Lab)\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nThis course aims to:\n1. Understand the fundamental concepts of generative AI models including, GANs, and transformers.\n2. Gain proficiency in implementing generative AI models using TensorFlow or PyTorch.\n3. Learn to evaluate and interpret the performance of generative AI models effectively.\n4. Explore real-world applications of generative AI across various domains such as image generation and\nnatural language processing.\n5. Enhance problem-solving skills by experimenting with different model architectures and datasets in\ngenerative AI tasks.\nUpon completion of this course, students will be able to:\n1. Design and implement generative models like GANs, VAEs, and U-Net for image synthesis.\n2. Apply and evaluate style transfer and diffusion"
         },
         {
-          "page": 170,
-          "score": 0.0283,
-          "text": "Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End Examination\nProfessional\nElective #5\nReinforcement\nLearning\n(22CAE08N)\nDevOps Tools\n(22ITE11N)\nRobotic Process\nAutomation\n(22CSE23)\nBlockchain\nTechnology and\nApplications\n(22ADE74N)\nGenerative AI\n(22ADE76N)\nProfessional\nElective #5\nLab\nReinforcement\nLearning Lab\n(22CAE09N)\nDevOps Tools\nLab\n(22ITE12N)\nRobotic Process\nAutomation lab\n(22CSE24)\nBlockchain\nTechnology and\nApplications lab\n(22ADE75N)\nGenerative AI\nLab\n(22ADE77N)\nOpen\nElective #2\nInfrastructure for\nSmart Cities\n(22CEO01)\nIntelligent\nTransportation\nSystems\n(22CEO05)\nFundamentals\nof Electrical\nVehicles\n(22EEO07)\nPrinciples of\nDesign\nThinking\n(22MEO01)\nNeural\nNetworks &\nFuzzy Logic\n(22ECO07)"
+          "page": 69,
+          "score": 0.029,
+          "text": "ive \u2013 I 3 - 3 40 60 3\n5. 22CSC11N Data Base Management Systems 3 - 3 40 60 3\n6. 22MBC01 Engineering Economics and Accountancy 3 - 3 40 60 3\n7. 22CEM01 Environmental Science 2 - 2 - 50 Non- Credit\nPRACTICAL\n8. 22ITC09N Enterprise Application Development lab - 3 3 50 50 1.5\n9. 22CSC13N Database Management Systems Lab - 3 3 50 50 1.5\n10. 22ADC42N Fundamentals of Machine Learning Lab - 3 3 50 50 1.5\n12. 22ADU01 Upskill Certification Course-I 60 Hours - - 0.5\nTOTAL 20 9 410 560 23\nClock Hours per week: 29\nProfessional\nElective #1\nDigital Image\nProcessing\n(22ADE43N)\nModern Mobile\nApplication\nDevelopment\n(22ITE04)\nFormal Language\nTheory and\nCompiler Design\n(22ADE44N)\nData\nWarehousing\n(22ADE45N)\nPrinciples of\nProgramming\nLanguages\n(22ADE46N)"
         },
         {
-          "page": 69,
+          "page": 119,
           "score": 0.0278,
-          "text": "ive \u2013 I 3 - 3 40 60 3\n5. 22CSC11N Data Base Management Systems 3 - 3 40 60 3\n6. 22MBC01 Engineering Economics and Accountancy 3 - 3 40 60 3\n7. 22CEM01 Environmental Science 2 - 2 - 50 Non- Credit\nPRACTICAL\n8. 22ITC09N Enterprise Application Development lab - 3 3 50 50 1.5\n9. 22CSC13N Database Management Systems Lab - 3 3 50 50 1.5\n10. 22ADC42N Fundamentals of Machine Learning Lab - 3 3 50 50 1.5\n12. 22ADU01 Upskill Certification Course-I 60 Hours - - 0.5\nTOTAL 20 9 410 560 23\nClock Hours per week: 29\nProfessional\nElective #1\nDigital Image\nProcessing\n(22ADE43N)\nModern Mobile\nApplication\nDevelopment\n(22ITE04)\nFormal Language\nTheory and\nCompiler Design\n(22ADE44N)\nData\nWarehousing\n(22ADE45N)\nPrinciples of\nProgramming\nLanguages\n(22ADE46N)"
+          "text": "earning, Encoder-decoder\nnetworks, Attention model, Transformer model, The bidirectional encoder representations from transformers\n(BERT) model, Tokenization and normalization with BERT Pre-built BERT classification model, Custom model\nwith BERT\nUNIT - IV\nGenerating Text with RNNs and GPT-2: Generating text \u2013 one character at a time, Data loading and pre-\nprocessing, Data normalization and tokenization, Training the model, Implementing learning rate decay as\ncustom callback, Generating text with greedy search, Generative Pre-Training (GPT-2) model, Text\nSummarization with Seq2seq: Overview of text summarization, Data loading and pre-processing, Data\ntokenization and vectorization, Seq2seq model with attention, Encoder model, Bahdanau attention layer,\nDecoder model, Training the model, Generating summaries, Greedy search, Beam search, Decoding penalties\nwith beam search, Evaluating"
         }
       ],
-      "retrieval_s": 0.062,
-      "generation_s": 30.226,
-      "total_s": 30.289,
+      "retrieval_s": 0.025,
+      "generation_s": 2.803,
+      "total_s": 2.828,
       "tokens": {
-        "completion_tokens": 19,
-        "prompt_tokens": 1494,
-        "total_tokens": 1513,
+        "prompt_tokens": 1373,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 813
+        },
+        "completion_tokens": 29,
+        "total_tokens": 1402
       },
-      "correct": false,
+      "correct": true,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 0.0,
-      "facts_hit": 0,
+      "fact_coverage": 1.0,
+      "facts_hit": 1,
       "facts_total": 1
     },
     {
@@ -654,9 +669,11 @@
         170,
         210
       ],
-      "answer": "The highest total credits are in Semester VIII, which has 230 credits.",
+      "answer": "The highest total credits are in SEMESTER-VI with 370 credits [p. 127].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        127
+      ],
       "retrieved_pages": [
         5,
         27,
@@ -666,47 +683,47 @@
       ],
       "passages": [
         {
-          "page": 210,
-          "score": 0.0323,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
-        },
-        {
           "page": 170,
-          "score": 0.0318,
+          "score": 0.0323,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
         },
         {
+          "page": 210,
+          "score": 0.032,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
+        },
+        {
           "page": 127,
-          "score": 0.0297,
+          "score": 0.0303,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
         },
         {
           "page": 5,
-          "score": 0.0295,
+          "score": 0.0299,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 I\nS. No\nCourse Code\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL T P/D CIE SEE\nTHEORY\n1 22MTC01 Linear Algebra & Calculus 3 1 - 3 40 60 4\n2 22PYC01 Optics and Semiconductor Physics 3 - - 3 40 60 3\n3 22CSC01N Problem Solving and Programming using C 2 1 - 3 40 60 3\n4 22EGC01 English 2 - - 3 40 60 2\nPRACTICAL\n5 22PYC03 Optics and Semiconductor Physics Lab - - 3 3 50 50 1.5\n6 22EGC02 English lab - - 2 3 50 50 1\n7 22CSC02N Problem Solving and Programming using C Lab - - 3 3 50 50 1.5\n8 22MEC01N Engineering Graphics - 1 3 3 50 50 2.5\n9 22MEC38N Digital Fabrication Workshop - - 3 3 50 50 1.5\nTOTAL 10 3 14 410 490 20\nClock Hours"
         },
         {
           "page": 27,
-          "score": 0.0286,
+          "score": 0.0292,
           "text": "22CYC01\nCHEMISTRY\nInstruction: 3L Hours per Week\nDuration of Semester End Examination: 3 Hours\nSemester End Examination: 60 Marks\nContinuous Internal Evaluation: 40 Marks\nCredits: 3\nCourse Objectives\nThis course aims to\n1. Develop the concepts of chemical bonding and chemical kinetics\n2. Provide conceptual knowledge about spontaneity terms of thermodynamics and applications of\nelectrochemical cell & batteries.\n3. Give an insight of stereochemistry and various types of organic reactions\n4. Impart theoretical knowledge, determination & softening of water in domestic & industrial use.\n5. Acquire the knowledge on Polymers, nanomaterial\u2019s and basic drugs of modern chemistry.\nCourse Outcomes\nAt the end of the course student will be able to:\n1. Identify the bond order & magnetic properties of various molecules and rate of chemical reactions.\n2. Discuss the properties using thermodynamic"
         }
       ],
-      "retrieval_s": 0.064,
-      "generation_s": 38.797,
-      "total_s": 38.861,
+      "retrieval_s": 0.037,
+      "generation_s": 4.093,
+      "total_s": 4.13,
       "tokens": {
-        "completion_tokens": 18,
         "prompt_tokens": 1831,
-        "total_tokens": 1849,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 784
+        },
+        "completion_tokens": 26,
+        "total_tokens": 1857
       },
       "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 0.5,
-      "facts_hit": 1,
+      "fact_coverage": 0.0,
+      "facts_hit": 0,
       "facts_total": 2
     },
     {
@@ -725,20 +742,25 @@
         170,
         210
       ],
-      "answer": "The total number of credits across all eight semesters of the programme is 230.",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
         69,
-        99,
         161,
         170,
+        179,
         210
       ],
       "passages": [
         {
-          "page": 210,
+          "page": 179,
           "score": 0.0284,
+          "text": "22ADE74N\nBLOCKCHAIN TECHNOLOGY AND APPLICATIONS\n(Professional Elective #5)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\n1. To develop a strong foundational understanding of blockchain technology and its core principles.\n2. To examine the significance and operational structure of the Bitcoin ecosystem.\n3. To explore Ethereum\u2019s supporting technologies, with a focus on consensus mechanisms and smart contract\nfunctionality.\n4. To introduce the architecture and components of Hyperledger Fabric for enterprise blockchain solutions.\n5. To familiarize students with real-world blockchain applications across diverse industry domains.\nUpon Successful Completion of This Course, Students Will Be Able To:\n1. Explore the Fundamentals of Distributed Systems and Blockchain Technology.\n2. Implement the Core Concepts of Bitcoin and the Consensus Mechanisms"
+        },
+        {
+          "page": 210,
+          "score": 0.0279,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
         },
         {
@@ -755,23 +777,18 @@
           "page": 161,
           "score": 0.0164,
           "text": "Integer Programming Problem: Introduction, Types of Integer Programming Problems, Gomory\u2019s All-IPP\nMethod, All IPP Algorithm, Branch and Bound Technique Game and strategies: Introduction, Game with\nmaximin-minimax principle (Pure Strategies), Game with Mixed Strategies, Dominance Property, Graphical\nMethod for 2 X n or m x 2 Games, Linear Programming Approach for Game Theory.\nUNIT - V\nConstruction of Network \u2013 Rules & Precautions, C.P.M. & P.E.R.T. Networks, Obtaining of Critical Path, Time\nestimates for activities, Probability of completion of project, Determination of floats (total, free, independent).\nTextbooks:\n1. Kanti Swarup, P. K. Gupta, Man Mohan, \u201cOperations Research\u201d, Sultan Chand Publications, 2010.\n2. R. Pannerselvam, \u201cOperations Research\u201d, PHI, 2nd Edition, 2016.\nSuggested Reading:\n1. Deb K. \u201cOptimization for Engineering Design Algorithms and Examples\u201d, PHI, 2000.\n2. Arora"
-        },
-        {
-          "page": 99,
-          "score": 0.0161,
-          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
         }
       ],
-      "retrieval_s": 0.055,
-      "generation_s": 20.439,
-      "total_s": 20.494,
+      "retrieval_s": 0.037,
+      "generation_s": 4.804,
+      "total_s": 4.841,
       "tokens": {
-        "completion_tokens": 20,
-        "prompt_tokens": 1637,
-        "total_tokens": 1657,
+        "prompt_tokens": 1568,
         "prompt_tokens_details": {
-          "cached_tokens": 784
-        }
+          "cached_tokens": 110
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1571
       },
       "correct": false,
       "hallucinated": false,
@@ -789,59 +806,61 @@
       "source_pages": [
         99
       ],
-      "answer": "In Semester V, the theory courses taught are 22ADC51N Advanced Artificial Neural Networks and 22ADC52N Introduction to Data Science. Their course codes are 22ADC51N and 22ADC52N, respectively.",
+      "answer": "The theory courses taught in Semester V are:\n- 22ADC51N Advanced Artificial Neural Networks [p. 47]\n- 22ADC52N Introduction to Data Science [p. 47]\n- 22CSC15N Operating Systems [p. 47]\n- 22CSC21N Software Engineering [p. 47]\n- 22ITC10N Computer Networks [p. 47]",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        47
+      ],
       "retrieved_pages": [
         47,
+        48,
         99,
-        116,
         170,
         210
       ],
       "passages": [
         {
-          "page": 210,
-          "score": 0.0291,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
-        },
-        {
-          "page": 170,
-          "score": 0.0286,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
-        },
-        {
           "page": 47,
-          "score": 0.0284,
+          "score": 0.03,
           "text": "22MTC07\nMATHEMATICAL AND STATISTICAL FOUNDATIONS\nInstruction 3 L Hours per week\nDuration of Semester End Examination 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites:\n1. Able to learn and Analysing data in using statistical tools.\n2. Able to fit the hypothetical data using probability distribution.\n3. Able to fit the random data using distribution function.\n4. Able to understand the data using the testing of Hypothesis.\n5. Able to understand the basic concepts of the Number Theory for data security.\n6.\nCourse Outcomes: Upon successful completion of this course, students will be able to:\n1. Apply the statistical averages for identifying behaviour of the data.\n2. Analyse the data using probabilistic models.\n3. Apply the probability function to characterise the random phenomenon.\n4. Analyse data using different methods of hypothesis testing.\n5. Apply the number theory concept to"
         },
         {
           "page": 99,
-          "score": 0.0282,
+          "score": 0.0288,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
         },
         {
-          "page": 116,
-          "score": 0.028,
-          "text": "22ADE59N\nPRINCIPLES OF CRYPTOGRAPHY\n(Professional Elective#2)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisite: Computer Networks.\nThis course aims to:\n1. Make students learn the basic principles of computer and network security, including attacks, services,\nand models.\n2. Familiarize students with essential number theory concepts used in cryptographic algorithms.\n3. Enable students to understand the design and working of symmetric and asymmetric encryption\nalgorithms like DES, AES, and RSA.\n4. Make students understand cryptographic hash functions, message authentication codes, and digital\nsignature schemes to ensure data integrity and authenticity.\nUpon completion of this course, students will be able to:\n1. Define fundamental concepts of computer security, distinguish types of attacks, and describe network\nsecurity models.\n2."
+          "page": 210,
+          "score": 0.0284,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
+        },
+        {
+          "page": 170,
+          "score": 0.0284,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
+        },
+        {
+          "page": 48,
+          "score": 0.0279,
+          "text": "2014.\n3. S.C.Gupta, V.K.Kapoor, \u201cFundamentals of Applied Statistics\u201d, Sultan Chand and Sons, 2014.\nOnline Resources:\nCourse\nCode Course Name Resource Links\n22MTC07\nMathematical\nand Statistical\nFoundation\n1. 2. https://archive.nptel.ac.in/courses/110/107/110107114/\n3. https://archive.nptel.ac.in/courses/111/101/111101137/\n(Week 1,2,4,5 &7)"
         }
       ],
-      "retrieval_s": 0.061,
-      "generation_s": 24.067,
-      "total_s": 24.127,
+      "retrieval_s": 0.041,
+      "generation_s": 7.161,
+      "total_s": 7.203,
       "tokens": {
-        "completion_tokens": 56,
-        "prompt_tokens": 1578,
-        "total_tokens": 1634,
+        "prompt_tokens": 1528,
         "prompt_tokens_details": {
-          "cached_tokens": 784
-        }
+          "cached_tokens": 319
+        },
+        "completion_tokens": 102,
+        "total_tokens": 1630
       },
-      "correct": false,
+      "correct": true,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 0.4,
-      "facts_hit": 2,
+      "fact_coverage": 1.0,
+      "facts_hit": 5,
       "facts_total": 5
     },
     {
@@ -853,8 +872,8 @@
       "source_pages": [
         209
       ],
-      "answer": "[232]",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
         124,
@@ -870,42 +889,42 @@
         },
         {
           "page": 232,
-          "score": 0.0317,
+          "score": 0.032,
           "text": "22ADC82N\nPROJECT PART-II\nInstruction\nDuration of SEE\nSEE\nCIE\nCredits\n8 Hours per Week\n---\n100 Marks\n100 Marks\n1. Enable the student to extend further the investigative study, either fully theoretical/practical or involving\nboth theoretical and practical work.\n2. The work shall be carried out under the guidance of a Supervisor from the Department alone or jointly\nwith a Supervisor drawn from R&D laboratory/Industry.\n3. Preparing an Action Plan for conducting the investigation, including teamwork.\nUpon successful completion of this course, students will be able to:\n1. Develop and execute a comprehensive project plan, including timelines, resources, and milestones, to\nensure successful project completion\n2. Implement a solution to the identified problem using appropriate engineering techniques and tools.\n3. Assess the effectiveness and efficiency of the implemented solution through testing"
         },
         {
-          "page": 124,
-          "score": 0.0313,
-          "text": "22ADC55N\nMINI PROJECT\nInstruction 2 Hours per week\nCIE 50 Marks\nCredits 1\nCOURSE OBJECTIVES:\n1. To enable students learning by doing.\n2. To develop the capability to analyze and solve real world problems.\n3. To inculcate innovative ideas of the students.\n4. To impart team building and management skills among students.\n5. To instill writing and presentation skills for completing the project.\nCOURSE OUTCOMES:\nUpon successful completion of this course, students will be able to:\n1. Interpret literature with the purpose of formulating a project proposal.\n2. Plan, Analyze, Design and Implement a project.\n3. Find the solution of identified problem with the help of modern Technology and\ngive priority to real time scenarios.\n4. Plan to work as a team and to focus on getting a working project done and\nsubmit a report within a stipulated period of time.\n5. Prepare and submit the Report and deliver"
-        },
-        {
           "page": 233,
-          "score": 0.0311,
+          "score": 0.0318,
           "text": "Guidelines for awarding marks in CIE: (Max. Marks: 100)\nEvaluation by Max. Marks Evaluation Criteria / Parameter\nDepartment\nReview\nCommittee\n10 Review 1\n15 Review 2\n25 Submission\nSupervisor\n10 Regularity and Punctuality\n10 Work Progress\n10 Quality of the work which may lead to\npublications\n10 Report Preparation\n10 Analytical / Programming / Experimental Skills\nGuidelines for awarding marks in SEE: (Max. Marks: 100)\nEvaluation by Max. Marks Evaluation Criteria / Parameter\nExternal and\nInternal\nExaminers\n20 PowerPoint Presentation\n40 Thesis Evaluation\nQuality of the project\n\u25cf Innovations\n\u25cf Applications\n\u25cf Live Research Projects\n\u25cf Scope for future study\n\u25cf Application to society\n20 Viva-Voce"
         },
         {
           "page": 124,
-          "score": 0.0306,
+          "score": 0.031,
+          "text": "22ADC55N\nMINI PROJECT\nInstruction 2 Hours per week\nCIE 50 Marks\nCredits 1\nCOURSE OBJECTIVES:\n1. To enable students learning by doing.\n2. To develop the capability to analyze and solve real world problems.\n3. To inculcate innovative ideas of the students.\n4. To impart team building and management skills among students.\n5. To instill writing and presentation skills for completing the project.\nCOURSE OUTCOMES:\nUpon successful completion of this course, students will be able to:\n1. Interpret literature with the purpose of formulating a project proposal.\n2. Plan, Analyze, Design and Implement a project.\n3. Find the solution of identified problem with the help of modern Technology and\ngive priority to real time scenarios.\n4. Plan to work as a team and to focus on getting a working project done and\nsubmit a report within a stipulated period of time.\n5. Prepare and submit the Report and deliver"
+        },
+        {
+          "page": 124,
+          "score": 0.0303,
           "text": "arios.\n4. Plan to work as a team and to focus on getting a working project done and\nsubmit a report within a stipulated period of time.\n5. Prepare and submit the Report and deliver presentation before the Departmental Committee.\nCO1 3 3 2 3 3 3 3 2 1 2 3 2 3 2\nCO2 3 3 3 3 3 3 3 2 1 2 3 1 3 2\nCO3 3 3 3 3 3 3 3 2 - 2 3 3 3 2\nCO4 2 2 2 3 3 3 3 2 3 3 2 2 3 2\nCO5 1 2 1 2 3 3 - 2 3 - 2 3 -\nThe students are required to choose a topic for a mini project related to the courses of the current semester or\nprevious semester. The student must implement and present the project as per the given schedule. During the\nimplementation of the project, Personnel Software Process (PSP) must be followed. Report of the project work\nhas to be submitted for evaluation.\nSchedule\nS No Description Duration\n1. Problem Identification / Selection 2 weeks\n2. Preparation of Abstract 1 week\n3. Design, Implementation and"
         }
       ],
-      "retrieval_s": 0.115,
-      "generation_s": 23.038,
-      "total_s": 23.153,
+      "retrieval_s": 0.083,
+      "generation_s": 3.258,
+      "total_s": 3.34,
       "tokens": {
-        "completion_tokens": 6,
         "prompt_tokens": 1205,
-        "total_tokens": 1211,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 455
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1208
       },
       "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
       "fact_coverage": 0.0,
       "facts_hit": 0,
-      "facts_total": 3
+      "facts_total": 2
     },
     {
       "id": "H05",
@@ -916,11 +935,11 @@
       "source_pages": [
         5
       ],
-      "answer": "The maximum CIE (Continuous Internal Evaluation) marks are 40 for a theory course, while the maximum SEE (Semester End Examination) marks are 60 for a practical course.",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
-        47,
+        46,
         49,
         170,
         210,
@@ -929,47 +948,47 @@
       "passages": [
         {
           "page": 210,
-          "score": 0.0296,
+          "score": 0.0306,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
         },
         {
-          "page": 170,
+          "page": 46,
           "score": 0.0295,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 III\nL: Lecture D: Drawing CIE - Continuous Internal Evaluation\nT: Tutorial P: Practical SEE: Semester End Examination\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction Scheme of Examination Credits Hours\nper Week\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22MTC07 Mathematical and Statistical Foundations 3 - 3 40 60 3\n2. 22ITC05N Discrete Mathematics 3 - 3 40 60 3\n3. 22ADC31N Exploratory Data Analysis and Visualization 2 - 3 40 60 2\n4. 22ITC02N Java Programming 3 - 3 40 60 3\n5. 22ITC01N Digital Logic and Computer Architecture 3 - 3 40 60 3\n6. 22CSC14N\nDesign and Analysis of\nAlgorithms\n3 - 3 40 60 3\n7. 22EGM01 Indian Constitution and Fundamental Principles 2 - 2 - 50"
+        },
+        {
+          "page": 49,
+          "score": 0.029,
+          "text": "Chaitanya Bharathi Institute of Technology\n22ITC05N\nDISCRETE MATHEMATICS\n(Common to CSE-AIML, AIML, AI&DS, CET and IT branches)\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nCOURSE OBJECTIVES:\nThis course aims to\n1. Introduce Propositional, Predicate Logic and various proof techniques for validation of arguments.\n2. Develop an understanding of counting, functions and relations.\n3. Familiarize with fundamental notions and applicability of graph theory and algebraic systems\nCOURSE OUTCOMES:\nAfter completion of this course, students will be able to\n1. Describe rules of inference for Propositional and Predicate logic.\n2. Demonstrate use of Set Theory, Venn Diagrams, and relations in Real-world scenarios.\n3. Model solutions using Generating Functions and Recurrence Relations.\n4. Determine the properties of graphs and trees to solve problems arising"
+        },
+        {
+          "page": 170,
+          "score": 0.0288,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
         },
         {
           "page": 232,
-          "score": 0.0283,
+          "score": 0.0285,
           "text": "22ADC82N\nPROJECT PART-II\nInstruction\nDuration of SEE\nSEE\nCIE\nCredits\n8 Hours per Week\n---\n100 Marks\n100 Marks\n1. Enable the student to extend further the investigative study, either fully theoretical/practical or involving\nboth theoretical and practical work.\n2. The work shall be carried out under the guidance of a Supervisor from the Department alone or jointly\nwith a Supervisor drawn from R&D laboratory/Industry.\n3. Preparing an Action Plan for conducting the investigation, including teamwork.\nUpon successful completion of this course, students will be able to:\n1. Develop and execute a comprehensive project plan, including timelines, resources, and milestones, to\nensure successful project completion\n2. Implement a solution to the identified problem using appropriate engineering techniques and tools.\n3. Assess the effectiveness and efficiency of the implemented solution through testing"
-        },
-        {
-          "page": 49,
-          "score": 0.0272,
-          "text": "Chaitanya Bharathi Institute of Technology\n22ITC05N\nDISCRETE MATHEMATICS\n(Common to CSE-AIML, AIML, AI&DS, CET and IT branches)\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nCOURSE OBJECTIVES:\nThis course aims to\n1. Introduce Propositional, Predicate Logic and various proof techniques for validation of arguments.\n2. Develop an understanding of counting, functions and relations.\n3. Familiarize with fundamental notions and applicability of graph theory and algebraic systems\nCOURSE OUTCOMES:\nAfter completion of this course, students will be able to\n1. Describe rules of inference for Propositional and Predicate logic.\n2. Demonstrate use of Set Theory, Venn Diagrams, and relations in Real-world scenarios.\n3. Model solutions using Generating Functions and Recurrence Relations.\n4. Determine the properties of graphs and trees to solve problems arising"
-        },
-        {
-          "page": 47,
-          "score": 0.0255,
-          "text": "22MTC07\nMATHEMATICAL AND STATISTICAL FOUNDATIONS\nInstruction 3 L Hours per week\nDuration of Semester End Examination 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites:\n1. Able to learn and Analysing data in using statistical tools.\n2. Able to fit the hypothetical data using probability distribution.\n3. Able to fit the random data using distribution function.\n4. Able to understand the data using the testing of Hypothesis.\n5. Able to understand the basic concepts of the Number Theory for data security.\n6.\nCourse Outcomes: Upon successful completion of this course, students will be able to:\n1. Apply the statistical averages for identifying behaviour of the data.\n2. Analyse the data using probabilistic models.\n3. Apply the probability function to characterise the random phenomenon.\n4. Analyse data using different methods of hypothesis testing.\n5. Apply the number theory concept to"
         }
       ],
-      "retrieval_s": 0.064,
-      "generation_s": 32.446,
-      "total_s": 32.51,
+      "retrieval_s": 0.04,
+      "generation_s": 4.795,
+      "total_s": 4.835,
       "tokens": {
-        "completion_tokens": 40,
-        "prompt_tokens": 1429,
-        "total_tokens": 1469,
+        "prompt_tokens": 1560,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 109
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1563
       },
       "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 0.5,
-      "facts_hit": 1,
-      "facts_total": 2
+      "fact_coverage": 0.0,
+      "facts_hit": 0,
+      "facts_total": 3
     },
     {
       "id": "H06",
@@ -980,14 +999,14 @@
       "source_pages": [
         170
       ],
-      "answer": "The courses offered as Professional Elective #5 options in Semester VII are:\n\n- Blockchain Technology and Applications Lab (22ADE75N)\n- Principles of Big Data Analytics (22ADC71N)\n- Principles Big Data Analytics Lab (22ADC72N)\n- Project Part (22ADC73N)",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
         99,
         127,
+        136,
         170,
-        204,
         210
       ],
       "passages": [
@@ -998,41 +1017,41 @@
         },
         {
           "page": 127,
-          "score": 0.0306,
+          "score": 0.0308,
           "text": "Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nProfessional\nElective #3\nImage and Video\nAnalytics\n(22ADE63N)\nScalable web\nApplication\nDevelopment\n(22ITE10)\nIntroduction to\nUAV Systems\n(22ADE64N)\nCyber Security\nEssentials\n(22ITE23)\nSocial Network\nAnalytics\n(22ADE65N)\nProfessional\nElective #4\nUser Interface and\nUser Experience\nDesign (22CSE08)\nHigh\nPerformance\nComputing\n(22CSE09N)\nServerless\nComputing\n(22ITE17)\nEthical Hacking\n(22CIE07)\nData Engineering\n(22ADE66N)\nOpen\nElective #1\nBioterrorism and\nNational Security\n(22BTO03)\nFundamentals of\nQuantum\nComputing\n(22MTO01)\nTechnical Writing\nSkills"
         },
         {
+          "page": 170,
+          "score": 0.0294,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
+        },
+        {
           "page": 99,
-          "score": 0.0302,
+          "score": 0.0288,
           "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
         },
         {
-          "page": 204,
-          "score": 0.0258,
-          "text": "22ADE75N\nBLOCKCHAIN TECHNOLOGY AND APPLICATIONS LAB\n(Professional Elective #5 Lab)\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nThis course aims to:\n1. Understand the core principles of Blockchain Technology.\n2. Explore the role of Ethereum in the blockchain ecosystem.\n3. Introduce the basics of Solidity Programming used for developing blockchain applications.\n4. Explore the development Environment used for smart contract development.\n5. Examine the Key Features of Hyperledger Fabric.\nUpon successful completion of this course, students will be able to:\n1. Explore the working of blockchain fundamentals such as cryptography and distributed computing.\n2. Implement smart contract on the Ethereum blockchain.\n3. Build smart contracts using Solidity programming language.\n4. Develop a DApp using smart contracts.\n5. Analyze Hyperledger fabric.\nList"
-        },
-        {
-          "page": 170,
-          "score": 0.0164,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
+          "page": 136,
+          "score": 0.0161,
+          "text": "22ITE10\nSCALABLE WEB APPLICATION DEVELOPMENT\n(Professional Elective #3)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nCOURSE OBJECTIVES:\nThis course aims to:\n1. Understand the basic concepts of the Spring Framework\n2. Provide basic knowledge of Web Application Development with Spring Boot and Restful APIs\n3. Explore data access with Spring\u2019s DAO Module\n4. Acquire Knowledge of Spring transaction management\n5. Study Spring\u2019s unit testing framework and Introduce Spring Security with Rest API\nCOURSE OUTCOMES:\nUpon completion of this course, students will be able to:\n1. Acquire the basic concepts of the Spring Framework\n2. Interact with databases using Spring's support for JDBC and JPA.\n3. Build spring boot applications using Dependency Injection concept\n4. Apply Transaction Management concepts of spring in Enterprise Application Development\nand"
         }
       ],
-      "retrieval_s": 0.091,
-      "generation_s": 36.153,
-      "total_s": 36.243,
+      "retrieval_s": 0.051,
+      "generation_s": 4.226,
+      "total_s": 4.277,
       "tokens": {
-        "completion_tokens": 69,
-        "prompt_tokens": 1460,
-        "total_tokens": 1529,
+        "prompt_tokens": 1467,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 112
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1470
       },
       "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 0.25,
-      "facts_hit": 1,
+      "fact_coverage": 0.0,
+      "facts_hit": 0,
       "facts_total": 4
     },
     {
@@ -1044,14 +1063,16 @@
       "source_pages": [
         213
       ],
-      "answer": "The prerequisites for 22ADE84N ML Ops are Machine Learning and Introduction to DevOps and Microservices.",
+      "answer": "The prerequisites for 22ADE84N ML Ops are:\n- Machine Learning.\n- Introduction to DevOps and Microservices. [p. 213]",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        213
+      ],
       "retrieved_pages": [
-        32,
         38,
         210,
         213,
+        214,
         227
       ],
       "passages": [
@@ -1062,35 +1083,35 @@
         },
         {
           "page": 210,
-          "score": 0.0303,
+          "score": 0.0305,
           "text": "uation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies and\nInnovation\n(22MEO05)\nStrategic\nEntrepreneurship\n(22MBO02)\nIndian\nTraditional\nKnowledge\n(22EGO03)\nProfessional\nElective #6 Explainable AI (22ADE83N)\nML Ops\n(22ADE84N)\nHealthcare\nAnalytics\n(22ADE85N)\nAI and Cyber\nForensics\n(22ADE86N)\nImmersive\nTechnologies\n(22CIE24)"
         },
         {
-          "page": 32,
-          "score": 0.0293,
-          "text": "22ITC20N\nDATA STRUCTURES USING C++\nInstruction 2L+1THours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites: Problem Solving and Programming using C (22CSC01N), Problem Solving and Programming\nusing C Lab (22CSC02N)\nCourse Objectives: The objectives of this course are to:\n1. Acquaint with OOP concepts.\n2. Familiarize with the asymptotic analysis of Algorithms.\n3. Learn sorting techniques.\n4. Explore linear and nonlinear data structures.\n5. Introduce pattern-matching algorithms and hashing.\nCourse Outcomes: After completion of the course, students will be able to:\n1. Understand the concepts of OOPs.\n2. Analyse the time complexity of operations on data structures.\n3. Apply sorting techniques, pattern-matching algorithms, and hashing.\n4. Demonstrate operations on linear and nonlinear data structures.\n5. Develop solutions to the problems using linear and"
+          "page": 214,
+          "score": 0.0303,
+          "text": "l, Mark, Nicolas Omont, Cl\u00e9ment Stenac, Kenji Lefevre, Du Phan, Joachim Zentici, Adrien\nLavoillotte, Makoto Miyazaki, and Lynn Heidmann. Introducing MLOps. O'Reilly Media, 2020.\n2. Burkov, Andriy. Machine Learning Engineering. True Positive Inc., 2020\nSuggested Reading:\n1. Ameisen, Emmanuel. Building Machine Learning Powered Applications. O\u2019Reilly Media, 2020.\n2. ML Ops: Operationalizing Data Science by David Sweenor, Dev Kannabiran, Thomas Hill, Steven\nHillion, Dan Rope and Michael O\u2019Connell-O\u2019Reilly.\n3. Operationalizing Data Science by David Sweenor, Dev Kannabiran, Thomas Hill, Steven Hillion, Dan\nRope and Michael O\u2019Connell-O\u2019Reilly"
         },
         {
           "page": 227,
-          "score": 0.0291,
+          "score": 0.0296,
           "text": "22MBO02\nSTRATEGIC ENTREPRENEURSHIP\n(Open Elective#3)\nInstruction 3L Hours per week\nDuration of SEE 3 Hou rs\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites: Nil\nThis course aims to:\n1. To understand the importance of generating new ideas through Entrepreneurship and identify the\nskills for making informed Business Decisions.\n2. To provide insights on various branding, promotion, commercialization and financial planning.\n3. To help the students develop their abilities for applying various Strategic Management Concepts in\nsolving real time problems in Business.\nUpon completion of this course, students will be able to:\n1. Use innovative skills to generate ideas for new products and services.\n2. Evaluate the feasibility of ideas, and develop a strategy from commercialization.\n3. Use technology to select target markets, profile target customers, define venture\u2019s mission, and\ncreate"
         },
         {
           "page": 38,
-          "score": 0.0282,
+          "score": 0.0287,
           "text": "22ITC21N\nDATA STRUCTURES USING C++ LAB\nInstruction 2P Hours per week\nDuration of Semester End Examination 3Hours\nSemester End Examination 50Marks\nCIE 50Marks\nCredits 1\nPrerequisites: Problem Solving and Programming using C (22CSC01N), Problem Solving and Programming\nusing C Lab (22CSC02N)\nCourse Objectives: The objectives of this course are to:\n1. Acquaint with OOP concepts.\n2. Learn sorting techniques.\n3. Explore linear and nonlinear data structures.\n4. Introduce pattern-matching algorithms\n5. Explain hashing and Collision handling.\nCourse Outcomes: After completion of the course, students will be able to:\n1. Practice the concepts of OOPs.\n2. Define ADT for linear and nonlinear Data Structures.\n3. Apply sorting techniques, pattern matching algorithm, and hashing.\n4. Demonstrate standard operations on linear and nonlinear data structures.\n5. Develop solutions to the problems using"
         }
       ],
-      "retrieval_s": 0.055,
-      "generation_s": 24.802,
-      "total_s": 24.857,
+      "retrieval_s": 0.039,
+      "generation_s": 3.742,
+      "total_s": 3.78,
       "tokens": {
-        "completion_tokens": 25,
-        "prompt_tokens": 1182,
-        "total_tokens": 1207,
+        "prompt_tokens": 1160,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 323
+        },
+        "completion_tokens": 36,
+        "total_tokens": 1196
       },
       "correct": true,
       "hallucinated": false,
@@ -1108,60 +1129,60 @@
       "source_pages": [
         181
       ],
-      "answer": "Unit II of 22ADE76N Generative AI covers the following topics:\n\n- Understanding the fundamental concepts of generative AI models including GANs and transformers.\n- Gaining proficiency in implementing generative AI models using TensorFlow or PyTorch.\n- Learning to evaluate and interpret the performance of generative AI models effectively.\n- Exploring real-world applications of generative AI across various domains such as image generation and natural language processing.\n- Enhancing problem-solving skills by experimenting with different model architectures and datasets in generative AI tasks.",
+      "answer": "Unit II of 22ADE76N Generative AI covers Generative Adversarial network (GAN) including its introduction, various architectures such as Deep Convolution GAN, Wasserstein GAN with Gradient Penalty (WGAN-GP), Conditional GAN (CGAN), and advanced models like Progressive GAN, StyleGAN, and StyleGAN2. [p. 181]",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        181
+      ],
       "retrieved_pages": [
-        170,
         181,
         182,
-        206,
-        214
+        206
       ],
       "passages": [
         {
           "page": 181,
-          "score": 0.0325,
+          "score": 0.0328,
           "text": "22ADE76N\nGENERATIVE AI\n(Professional Elective #5)\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPre-requisites: Python Programming, Deep Learning\nThis course aims to:\n1. Introduce the fundamentals of generative modeling and deep learning.\n2. Explore key architectures including VAEs, GANs, and Diffusion Models.\n3. Apply TensorFlow/Keras to build generative models\n4. Understand applications of generative AI in text, image, music, and multimodal domains.\n5. Examine current and future trends in generative AI and its real-world impact.\nUpon completion of this course, students will be able to:\n1. Understand foundational concepts of generative modelling, probability theory, and Variational\nAutoencoders.\n2. Analyze and implement various GAN architectures for generating synthetic data and images.\n3. Explore and evaluate diffusion models including"
         },
         {
           "page": 206,
-          "score": 0.0323,
+          "score": 0.032,
           "text": "22ADE77N\nGENERATIVE AI LAB\n(Professional Elective#5 Lab)\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nThis course aims to:\n1. Understand the fundamental concepts of generative AI models including, GANs, and transformers.\n2. Gain proficiency in implementing generative AI models using TensorFlow or PyTorch.\n3. Learn to evaluate and interpret the performance of generative AI models effectively.\n4. Explore real-world applications of generative AI across various domains such as image generation and\nnatural language processing.\n5. Enhance problem-solving skills by experimenting with different model architectures and datasets in\ngenerative AI tasks.\nUpon completion of this course, students will be able to:\n1. Design and implement generative models like GANs, VAEs, and U-Net for image synthesis.\n2. Apply and evaluate style transfer and diffusion"
         },
         {
-          "page": 170,
-          "score": 0.0304,
-          "text": "Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End Examination\nProfessional\nElective #5\nReinforcement\nLearning\n(22CAE08N)\nDevOps Tools\n(22ITE11N)\nRobotic Process\nAutomation\n(22CSE23)\nBlockchain\nTechnology and\nApplications\n(22ADE74N)\nGenerative AI\n(22ADE76N)\nProfessional\nElective #5\nLab\nReinforcement\nLearning Lab\n(22CAE09N)\nDevOps Tools\nLab\n(22ITE12N)\nRobotic Process\nAutomation lab\n(22CSE24)\nBlockchain\nTechnology and\nApplications lab\n(22ADE75N)\nGenerative AI\nLab\n(22ADE77N)\nOpen\nElective #2\nInfrastructure for\nSmart Cities\n(22CEO01)\nIntelligent\nTransportation\nSystems\n(22CEO05)\nFundamentals\nof Electrical\nVehicles\n(22EEO07)\nPrinciples of\nDesign\nThinking\n(22MEO01)\nNeural\nNetworks &\nFuzzy Logic\n(22ECO07)"
+          "page": 181,
+          "score": 0.0303,
+          "text": "ive Modelling, Generative Modelling Framework, Core Probability Theory: Sample Space, Probability\nDensity Function, Parametric Modelling, Likelihood, Maximum Likelihood Estimation, Variational\nAutoencoder: Architecture, Exploring the Latent Space,\nUNIT- II\nGenerative Adversarial network: Introduction, Deep Convolution GAN, Wasserstein GAN with Gradient\nPenalty (WGAN-GP), Conditional GAN (CGAN), Advanced GAN: Progressive GAN, StyleGAN, StyleGAN2"
         },
         {
-          "page": 214,
-          "score": 0.0278,
-          "text": "UNIT \u2013 III\nPreparing for Production- Runtime Environments, Model Risk Evaluation and Mitigation, Machine Learning\nSecurity. Deploying to Production- CI/CD Pipelines, Building ML Artifacts, Deployment Strategies, Scaling\nDeployments.\nUNIT \u2013 IV\nMonitoring and Feedback Loop- Understanding Model Degradation- Ground Truth Evaluation, Input Drift\nDetection, Drift Detection in Practice-Example Causes of Data Drift and Drift Detection Techniques, The\nFeedback Loop.\nUNIT \u2013 V\nModel Governance-Matching Governance with Risk Level, The New Wave of AI-Specific Regulations, The\nEmergence of Responsible AI, Key Elements of Responsible AI, A Template for MLOps Governance, MLOps:\nReal-World Examples.\nTextbooks:\n1. Treveil, Mark, Nicolas Omont, Cl\u00e9ment Stenac, Kenji Lefevre, Du Phan, Joachim Zentici, Adrien\nLavoillotte, Makoto Miyazaki, and Lynn Heidmann. Introducing MLOps. O'Reilly Media, 2020.\n2."
+          "page": 181,
+          "score": 0.0301,
+          "text": "heory, and Variational\nAutoencoders.\n2. Analyze and implement various GAN architectures for generating synthetic data and images.\n3. Explore and evaluate diffusion models including training, sampling, and analysis processes.\n4. Apply transformer-based architectures for language modelling and fine-tune encoder/decoder models.\n5. Develop effective prompting strategies to control and enhance outputs from generative language\nmodels.\nCO1 2 1 1 - - - - - - 2 1 3\nCO2 2 3 2 3 3 - - - - - - 3 1 3\nCO3 2 3 2 3 3 - - - - - - 2 1 3\nCO4 2 3 2 3 3 - - - - - - 2 1 3\nCO5 1 2 2 3 3 - - - - - - 2 1 3\nUNIT - I\nGenerative Modelling: What is Generative Modelling, Generative vs. Discriminative Models, The Rise of\nGenerative Modelling, Generative Modelling Framework, Core Probability Theory: Sample Space, Probability\nDensity Function, Parametric Modelling, Likelihood, Maximum Likelihood Estimation,"
         },
         {
           "page": 182,
-          "score": 0.0274,
+          "score": 0.029,
           "text": "UNIT- III\nDiffusion Models: Introduction, Denoising Diffusion Models (DDM) and its process, Diffusion Schedules, The\nReverse Diffusion Process, The U-Net Denoising Model- Training, Sampling and Analysis, Stable Diffusion,\nDALL.E 2- Architecture, training Process, GLIDE, ImageGen\nUNIT - IV\nTransformers: Introduction, Architecture- Attention, Multi head Attention, Masking, Transformer Block,\nEncoder Based only Transformers Architectures and Fine Tuning: BERT, Generative LLMs: Introduction to\nLLMs, Decoder-only Transformers, Training LLMs, Fine-tuning LLMs, Introduction to various LLM: GPT,\nFalcon, LLaMA2\nUNIT- V\nPrompt Engineering: Introduction, Prompt Engineering Strategies, Advanced Prompting Methods: Chain of\nThought, Problem Decomposition, Self-refinement, Ensembling, RAG and Tool Use, Learning to Prompt:\nPrompt Optimization, Soft Prompts\nTEXT BOOK:\n1. David Foster, Generative Deep"
         }
       ],
-      "retrieval_s": 0.09,
-      "generation_s": 39.402,
-      "total_s": 39.492,
+      "retrieval_s": 0.045,
+      "generation_s": 4.487,
+      "total_s": 4.532,
       "tokens": {
-        "completion_tokens": 110,
-        "prompt_tokens": 1346,
-        "total_tokens": 1456,
+        "prompt_tokens": 1178,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 540
+        },
+        "completion_tokens": 82,
+        "total_tokens": 1260
       },
       "correct": true,
       "hallucinated": false,
       "fabricated_citation": false,
       "fact_coverage": 1.0,
-      "facts_hit": 1,
-      "facts_total": 1
+      "facts_hit": 4,
+      "facts_total": 4
     },
     {
       "id": "H09",
@@ -1172,17 +1193,24 @@
       "source_pages": [
         118
       ],
-      "answer": "The course listed as Professional Elective #2 with 'Deep Learning' as its prerequisite is \"Federated Machine Learning\".",
+      "answer": "The course listed as Professional Elective #2 with 'Deep Learning' as its prerequisite is FEDERATED MACHINE LEARNING [p. 110].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        110
+      ],
       "retrieved_pages": [
         110,
-        114,
         118,
-        181,
-        217
+        120,
+        134,
+        181
       ],
       "passages": [
+        {
+          "page": 118,
+          "score": 0.0323,
+          "text": "22ADE50N\nNATURAL LANGUAGE PROCESSING WITH TRANSFORMERS\n(Professional Elective#2)\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPREREQUISITE: Deep Learning\nCOURSE OBJECTIVES: This course aims to:\n1. Understand the Transformer Architecture\n2. Get familiar with models like BERT, GPT, Roberta, T5, and Distil BERT.\n3. Learn how to fine-tune these models for downstream tasks\n4. Understand Tokenization & Embeddings\n5. Apply Transformers to NLP Tasks.\nCOURSE OUTCOMES: Upon completion of this course, students will be able to:\n1. Apply text preprocessing techniques such as tokenization, stop word removal, POS tagging, and\nvectorization on natural language data.\n2. Make use of pre-trained deep learning models like BiLSTM and CRF for sentiment analysis and named\nentity recognition.\n3. Explain the application of transfer learning techniques using"
+        },
         {
           "page": 181,
           "score": 0.0315,
@@ -1194,31 +1222,26 @@
           "text": "22ADE56N\nFEDERATED MACHINE LEARNING\n(Professional Elective#2)\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPREREQUISITE: Machine Learning\nCOURSE OBJECTIVES: This course aims to:\n1. Introduce the theoretical foundations of Federated Learning (FL)\n2. Familiarize with mathematical models and algorithms including Federated Averaging, Secure Multi-\nParty Computation, and Differential Privacy.\n3. Explore the privacy threat models and security mechanisms involved in FL, including homomorphic\nencryption and secure aggregation.\n4. Delve into the scalability challenges in FL and study scalability-oriented distributed machine learning\nschemes.\n5. Examine advanced topics in FL theory, including Federated transfer learning, fairness-aware Profit-\nsharing frameworks, and federated reinforcement learning.\nCOURSE OUTCOMES: Upon completion of this course,"
         },
         {
-          "page": 118,
-          "score": 0.0311,
-          "text": "22ADE50N\nNATURAL LANGUAGE PROCESSING WITH TRANSFORMERS\n(Professional Elective#2)\nInstruction 3L Hours per week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPREREQUISITE: Deep Learning\nCOURSE OBJECTIVES: This course aims to:\n1. Understand the Transformer Architecture\n2. Get familiar with models like BERT, GPT, Roberta, T5, and Distil BERT.\n3. Learn how to fine-tune these models for downstream tasks\n4. Understand Tokenization & Embeddings\n5. Apply Transformers to NLP Tasks.\nCOURSE OUTCOMES: Upon completion of this course, students will be able to:\n1. Apply text preprocessing techniques such as tokenization, stop word removal, POS tagging, and\nvectorization on natural language data.\n2. Make use of pre-trained deep learning models like BiLSTM and CRF for sentiment analysis and named\nentity recognition.\n3. Explain the application of transfer learning techniques using"
+          "page": 134,
+          "score": 0.0301,
+          "text": "22ADE63N\nIMAGE AND VIDEO ANALYTICS\n(Professional Elective#3)\nPREREQUISITE: NIL.\nCOURSE OBJECTIVES:\nThis course aims to:\n1. To impart knowledge on the basic principles and concepts in digital image and video analytics.\n2. To explore and demonstrate real time image and video analytics in solving practical problems of commercial\nand scientific interests.\nCOURSE OUTCOMES:\nUpon completion of this course, students will be able to:\n1. Understand the requirements of image processing for computer vision and video analysis.\n2. Illustrate the image pre-processing methods.\n3. Develop various object detection techniques.\n4. Understand the various face recognition mechanisms.\n5. Elaborate on deep learning-based video analytics.\nCO1 2 1 1 2 2 - - - - - - 2 2 2\nCO2 - 1 1 1 - - - - - - - 1 1 2\nCO3 2 1 1 1 - - - - - - - 2 1 2\nCO4 2 1 1 1 - - - - - - - 1 1 2\nCO5 - 1 1 1 - - - - - - - 1 1 2\nUNIT -"
         },
         {
-          "page": 217,
-          "score": 0.0304,
-          "text": "22ADE86N\nAI AND CYBER FORENSICS\n(Professional Elective #6)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisite:\nThis course aims to:\nMake students understand the basic principles and phases of digital forensics, including identification,\ncollection, analysis, and legal procedures.\nFamiliarize students with the application of machine learning and deep learning techniques in digital forensic\ninvestigations.\nEnable students to understand computer foundations, data formats, and the digital investigation process essential\nfor forensic analysis.\nMake students learn the use of forensic tools, hard disk analysis methods, and Python scripting for evidence\nacquisition and validation.\nUpon completion of this course, students will be able to:\nDescribe the core concepts, types, and legal aspects of digital forensics and their role in cyber"
-        },
-        {
-          "page": 114,
-          "score": 0.0298,
-          "text": "22ADE58N\nBUSINESS INTELLIGENCE\n(Professional Elective#2)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPREREQUISITE: Python, SQL\nCOURSE OBJECTIVES:\nThis course aims to:\n1. Understand students with a foundational understanding of the evolution of Business Intelligence and\nArtificial Intelligences.\n2. To enable students to explore various BI implementation dimensions, understand the alignment between\nbusiness goals and BI strategies.\n3. To familiarize students with core BI technologies including analytical methods.\n4. To introduce students to the modern tools to learn in business analytics, including R, Python, Tableau,\nPower BI.\n5. To develop an understanding of practical BI applications in functional business areas through real-world\ncase studies.\nCOURSE OUTCOMES:\nUpon completion of this course, students will be able to:\n1. Understand the"
+          "page": 120,
+          "score": 0.0299,
+          "text": "22ADC53N\nADVANCED ARTIFICIAL NEURAL NETWORKS LAB\nInstruction 3P Hours per week\nDuration of SEE 3 Hours\nSEE 50 Marks\nCIE 50 Marks\nCredits 1.5\nPrerequisite: Python Programming\nThis course aims to:\n1. Implement deep learning architectures like perceptron\u2019s, MLPs, and CNNs for classification tasks.\n2. Apply and compare optimization techniques such as SGD, Momentum, and Adam.\n3. Utilize regularization methods like L1, L2, and dropout to enhance model generalization.\n4. Perform hyperparameter tuning using grid or random search to optimize model performance.\n5. Solve real-world problems like image and text classification using deep learning models\nUpon completion of this course, students will be able to:\n1. Design and evaluate deep learning models for binary and multi-class classification.\n2. Optimize models using various gradient-based techniques and analyze their performance.\n3. Apply"
         }
       ],
-      "retrieval_s": 0.068,
-      "generation_s": 20.252,
-      "total_s": 20.32,
+      "retrieval_s": 0.05,
+      "generation_s": 4.524,
+      "total_s": 4.575,
       "tokens": {
-        "completion_tokens": 26,
-        "prompt_tokens": 1197,
-        "total_tokens": 1223,
+        "prompt_tokens": 1279,
         "prompt_tokens_details": {
-          "cached_tokens": 325
-        }
+          "cached_tokens": 109
+        },
+        "completion_tokens": 34,
+        "total_tokens": 1313
       },
       "correct": false,
       "hallucinated": false,
@@ -1236,59 +1259,61 @@
       "source_pages": [
         127
       ],
-      "answer": "In Semester VI, there are 5 theory courses listed, and 7 practical courses listed. The total credit for Semester VI is 23.",
+      "answer": "In Semester VI, there are 6 theory courses and 3 practical courses listed. The semester total credit is 18 [p. 127].",
       "refused": false,
-      "cited_pages": [],
+      "cited_pages": [
+        127
+      ],
       "retrieved_pages": [
+        47,
         69,
         127,
-        195,
-        219
+        170
       ],
       "passages": [
         {
           "page": 69,
-          "score": 0.0282,
+          "score": 0.0294,
           "text": "ive \u2013 I 3 - 3 40 60 3\n5. 22CSC11N Data Base Management Systems 3 - 3 40 60 3\n6. 22MBC01 Engineering Economics and Accountancy 3 - 3 40 60 3\n7. 22CEM01 Environmental Science 2 - 2 - 50 Non- Credit\nPRACTICAL\n8. 22ITC09N Enterprise Application Development lab - 3 3 50 50 1.5\n9. 22CSC13N Database Management Systems Lab - 3 3 50 50 1.5\n10. 22ADC42N Fundamentals of Machine Learning Lab - 3 3 50 50 1.5\n12. 22ADU01 Upskill Certification Course-I 60 Hours - - 0.5\nTOTAL 20 9 410 560 23\nClock Hours per week: 29\nProfessional\nElective #1\nDigital Image\nProcessing\n(22ADE43N)\nModern Mobile\nApplication\nDevelopment\n(22ITE04)\nFormal Language\nTheory and\nCompiler Design\n(22ADE44N)\nData\nWarehousing\n(22ADE45N)\nPrinciples of\nProgramming\nLanguages\n(22ADE46N)"
         },
         {
+          "page": 170,
+          "score": 0.029,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
+        },
+        {
           "page": 127,
-          "score": 0.0272,
+          "score": 0.0269,
           "text": "Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nProfessional\nElective #3\nImage and Video\nAnalytics\n(22ADE63N)\nScalable web\nApplication\nDevelopment\n(22ITE10)\nIntroduction to\nUAV Systems\n(22ADE64N)\nCyber Security\nEssentials\n(22ITE23)\nSocial Network\nAnalytics\n(22ADE65N)\nProfessional\nElective #4\nUser Interface and\nUser Experience\nDesign (22CSE08)\nHigh\nPerformance\nComputing\n(22CSE09N)\nServerless\nComputing\n(22ITE17)\nEthical Hacking\n(22CIE07)\nData Engineering\n(22ADE66N)\nOpen\nElective #1\nBioterrorism and\nNational Security\n(22BTO03)\nFundamentals of\nQuantum\nComputing\n(22MTO01)\nTechnical Writing\nSkills"
         },
         {
-          "page": 195,
+          "page": 47,
           "score": 0.0164,
-          "text": "mentors, in a group sitting.\n\u2022 Tutorials (experiments or practical) are important for this course. The difference is that the laboratory\nis everyday life, and practical are how you behave and work in real life. Depending on the nature of topics,\nworksheets, home assignments and/or activities are included.\n\u2022 The practice sessions would also provide support to a student in performing actions commensurate to\nhis/her beliefs. It is intended that this would lead to the development of commitment, namely behaving and\nworking based on basic human values.\n\u2022 It is advised to share the experience of the faculty to the class in a capsule form.\n\u2022 Involve more in evaluating the student by different activities with proper RUBRCCS\nASSESSMENT:\nThis is a compulsory credit course. The assessment is to provide a fair state of development of the student, so\nparticipation in classroom discussions, self-"
+          "text": "22MTC07\nMATHEMATICAL AND STATISTICAL FOUNDATIONS\nInstruction 3 L Hours per week\nDuration of Semester End Examination 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPrerequisites:\n1. Able to learn and Analysing data in using statistical tools.\n2. Able to fit the hypothetical data using probability distribution.\n3. Able to fit the random data using distribution function.\n4. Able to understand the data using the testing of Hypothesis.\n5. Able to understand the basic concepts of the Number Theory for data security.\n6.\nCourse Outcomes: Upon successful completion of this course, students will be able to:\n1. Apply the statistical averages for identifying behaviour of the data.\n2. Analyse the data using probabilistic models.\n3. Apply the probability function to characterise the random phenomenon.\n4. Analyse data using different methods of hypothesis testing.\n5. Apply the number theory concept to"
         },
         {
           "page": 127,
           "score": 0.0164,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
-        },
-        {
-          "page": 219,
-          "score": 0.0161,
-          "text": "22CIE24\nIMMERSIVE TECHNOLOGIES\n(Professional Elective#6)\nInstruction 3 L Hours per Week\nDuration of SEE 3 Hours\nSEE 60 Marks\nCIE 40 Marks\nCredits 3\nPre-Requisites\nBasic knowledge on XR devices (Oculus Quest, HoloLens, HTC Vive), linear algebra, vectors, and 3D\ngeometry and Python, C++, C#, or JavaScript \u2014 especially for Unity or Unreal Engine development\nCourse Objectives\nTo provide an understanding of Virtual Reality, its core concepts, and its role as a medium for immersive\ncommunication and interaction.\nTo explore the role of human perception, interaction, and presence in virtual environments, emphasizing the\nconcept of the human-in-the-loop in immersive systems.\nTo understand the methods and technologies used to interface participants with virtual environments and\neffectively present immersive experiences.\nTo examine interaction techniques and system components that enable dynamic"
         }
       ],
-      "retrieval_s": 0.092,
-      "generation_s": 35.867,
-      "total_s": 35.959,
+      "retrieval_s": 0.053,
+      "generation_s": 4.497,
+      "total_s": 4.55,
       "tokens": {
-        "completion_tokens": 31,
-        "prompt_tokens": 1615,
-        "total_tokens": 1646,
+        "prompt_tokens": 1789,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 809
+        },
+        "completion_tokens": 34,
+        "total_tokens": 1823
       },
       "correct": false,
       "hallucinated": false,
       "fabricated_citation": false,
-      "fact_coverage": 0.0,
-      "facts_hit": 0,
-      "facts_total": 1
+      "fact_coverage": 0.33,
+      "facts_hit": 1,
+      "facts_total": 3
     },
     {
       "id": "U01",
@@ -1303,46 +1328,47 @@
       "retrieved_pages": [
         1,
         2,
+        3,
         99,
         127
       ],
       "passages": [
         {
           "page": 1,
-          "score": 0.032,
+          "score": 0.0323,
           "text": "B.E. (ARTIFICIAL INTELLIGENCE AND DATA SCIENCE)\nSCHEME OF INSTRUCTION AND SYLLABI OF\nB.E. / B.TECH. I to VIII Semesters FOR\n(In line with AICTE Model Curriculum with effect from AY 2022-23)\n(R\u201322 A Regulation)\nCHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY (A)\nAffiliated to OU, Approved by AICTE, Accredited by NBA, NAAC (A++) Kokapet Village, Gandipet Mandal,\nHyderabad\u2013 500 075. Telangana\nE-Mail: principal@cbit.ac.in; Website: www.cbit.ac.in; Phone Nos.: 040-24193276 / 277 / 279"
         },
         {
-          "page": 127,
-          "score": 0.0313,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
-        },
-        {
           "page": 99,
-          "score": 0.031,
+          "score": 0.0313,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
         },
         {
+          "page": 127,
+          "score": 0.0308,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
+        },
+        {
           "page": 2,
-          "score": 0.0306,
+          "score": 0.0304,
           "text": "To establish strong partnerships with industries and research organizations in the field of\nArtificial Intelligence and Data Science, and to excel in the emerging areas of research by\ncreating innovative solutions.\nM3: To cultivate a strong sense of social responsibility among students, fostering their\ninclination to utilize their knowledge and skills for the betterment of society.\nM4: To motivate and mentor students to become trailblazers in Artificial Intelligence and Data\nScience, and develop an entrepreneurial mindset that nurtures innovation and creativity.\nProgram Educational Objectives (PEOs) of B.E (AI&DS)\nGraduates of AI & DS will be able to:\nPEO1: Adapt emerging technologies of Artificial Intelligence & Data Science and develop\nstate of the art solutions in the fields of Manufacturing, Agriculture, Health-care, Education,\nand Cyber Security.\nPEO2: Exhibit professional"
         },
         {
-          "page": 99,
-          "score": 0.0293,
-          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
+          "page": 3,
+          "score": 0.0299,
+          "text": "Program Specific Outcomes (PSOs) of B.E (AI&DS)\nAfter successful completion of the program, students will be able to:\nPSO1: Exhibit proficiency of Artificial Intelligence and Data Science in providing sustainable\nsolutions by adapting to societal, environmental and ethical concerns to real world problems.\nPSO2: Develop professional skills in the thrust areas like ANN and Deep learning, Robotics,\nInternet of Things and Big Data Analytics.\nPSO3: Pursue higher studies in Artificial Intelligence and Data Science in reputed Universities\nand to work in research establishments.\nProgramme Outcomes (POs)of B.E (AI&DS)\nPO1: Engineering Knowledge: Apply knowledge of mathematics, natural science,\ncomputing, engineering fundamentals and an engineering specialization to develop to the\nsolution of complex engineering problems.\nPO2: Problem Analysis: Identify, formulate, review research literature and"
         }
       ],
-      "retrieval_s": 0.067,
-      "generation_s": 30.142,
-      "total_s": 30.209,
+      "retrieval_s": 0.043,
+      "generation_s": 2.016,
+      "total_s": 2.058,
       "tokens": {
-        "completion_tokens": 3,
-        "prompt_tokens": 1531,
-        "total_tokens": 1534,
+        "prompt_tokens": 1458,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 1072
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1461
       },
       "correct": true,
       "hallucinated": false,
@@ -1364,7 +1390,7 @@
       "retrieved_pages": [
         2,
         99,
-        129,
+        127,
         165
       ],
       "passages": [
@@ -1379,14 +1405,14 @@
           "text": "To establish strong partnerships with industries and research organizations in the field of\nArtificial Intelligence and Data Science, and to excel in the emerging areas of research by\ncreating innovative solutions.\nM3: To cultivate a strong sense of social responsibility among students, fostering their\ninclination to utilize their knowledge and skills for the betterment of society.\nM4: To motivate and mentor students to become trailblazers in Artificial Intelligence and Data\nScience, and develop an entrepreneurial mindset that nurtures innovation and creativity.\nProgram Educational Objectives (PEOs) of B.E (AI&DS)\nGraduates of AI & DS will be able to:\nPEO1: Adapt emerging technologies of Artificial Intelligence & Data Science and develop\nstate of the art solutions in the fields of Manufacturing, Agriculture, Health-care, Education,\nand Cyber Security.\nPEO2: Exhibit professional"
         },
         {
-          "page": 129,
-          "score": 0.0299,
-          "text": "ional Distributions, Exact Inference in Bayesian Networks, Probabilistic Reasoning\nover Time: Time and Uncertainty, Inference in Temporal Models, Hidden Markov Models\nTextbooks:\n1. Stuart Russell, Peter Norvig, \"Artificial Intelligence: A Modern Approach\", Pearson Edition, 4th Edition\nSuggested Reading:\n1. Rich, Knight, Nair: \u2015Artificial intelligence\u2016, Tata McGraw Hill, Third Edition, 2009.\n2. Nilsson, N., \u2015Artificial Intelligence: A New Synthesis\u2016, San Francisco, Morgan Kaufmann, 1998.\n3. Kulkarni, Parag, Joshi, Prachi , \u2015Artificial Intelligence: Building Intelligent Systems\u2016, PHI, 2015\n4. Saroj Kaushik, \"Artificial Intelligence\", Cengage Learning India, 2011.\nWeb Resources:\n1. https://onlinecourses.nptel.ac.in/noc19_cs19/\n2. https://www.coursera.org/learn/ai-for-everyone"
+          "page": 99,
+          "score": 0.0313,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
         },
         {
-          "page": 99,
-          "score": 0.0297,
-          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
+          "page": 127,
+          "score": 0.0306,
+          "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
         },
         {
           "page": 165,
@@ -1394,16 +1420,16 @@
           "text": "Textbook:\n1. Russell, Norvig, \u2015Artificial Intelligence: A Modern Approach\u2016, Pearson Education, Third Edition,\n2015\n2. Antony So, William so. Zsolt Nagy \u2015The Applied Artificial Workshop, PACKT,1st edition 2020\nSuggested Reading:\n1. Saroj Kaushik, \u2015Artificial Intelligence\u2016, Cengage Learning India, 2011.\n2. Rich, Knight, Nair: \u2015Artificial intelligence\u2016, Tata McGraw Hill, Third Edition, 2009.\n3. Nicole Bauerle, Ulrich Rieder, \u2015Markov Decision Process with Applications to Finance\u2016, Springer,\n2011.\n4. Nilsson. N., \u2015Artificial Intelligence: A New Synthesis\u2016, First Edition, Morgan Kaufmann, 1998.\n5. Trivedi, M.C., \u2015A Classical Approach to Artificial Intelligence\u2016, Khanna Publishing House, Delhi\nWeb Resources:\n1. https://ai.berkeley.edu/project_overview.html\n2. http://aima.cs.berkeley.edu/"
         }
       ],
-      "retrieval_s": 0.073,
-      "generation_s": 24.822,
-      "total_s": 24.895,
+      "retrieval_s": 0.047,
+      "generation_s": 1.827,
+      "total_s": 1.874,
       "tokens": {
-        "completion_tokens": 3,
-        "prompt_tokens": 1320,
-        "total_tokens": 1323,
+        "prompt_tokens": 1494,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 1234
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1497
       },
       "correct": true,
       "hallucinated": false,
@@ -1423,8 +1449,8 @@
       "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
+        69,
         75,
-        99,
         100,
         127,
         210
@@ -1441,9 +1467,9 @@
           "text": "Chaitanya Bharathi Institute of Technology\nUNIT - III\nSupport Vector Machines: Linear SVM Classification, Soft Margin Classification, Nonlinear SVM\nClassification: Polynomial Kernel, Similarity Features, Gaussian RBF Kernel, Computational Complexity, SVM\nRegression, Under the Hood: Decision Function and Predictions, Training Objective, Kernelized SVMs. Bayes\nClassification: Maximum Posteriori, Bayes Belief Networks.\nUNIT - IV\nRegression: Linear Regression: The Normal Equation, Computational Complexity, Gradient Descent: Batch\nGradient Descent, Stochastic Gradient Descent, Mini-batch Gradient Descent, Polynomial Regression, Learning\nCurves, Regularized Linear Models: Ridge Regression, Lasso Regression, Elastic Net, Early Stopping, Logistic\nRegression: Estimating Probabilities, Training and Cost Function, Decision Boundaries, Softmax Regression.\nUNIT - V\nDimensionality Reduction: The"
         },
         {
-          "page": 99,
+          "page": 210,
           "score": 0.0161,
-          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
+          "text": "uation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies and\nInnovation\n(22MEO05)\nStrategic\nEntrepreneurship\n(22MBO02)\nIndian\nTraditional\nKnowledge\n(22EGO03)\nProfessional\nElective #6 Explainable AI (22ADE83N)\nML Ops\n(22ADE84N)\nHealthcare\nAnalytics\n(22ADE85N)\nAI and Cyber\nForensics\n(22ADE86N)\nImmersive\nTechnologies\n(22CIE24)"
         },
         {
           "page": 100,
@@ -1451,21 +1477,21 @@
           "text": "daGrad, RMSProp, Adam,\nChoosing the Right Optimization Algorithm, Overfitting: Parameter Norm Penalties, L2 Parameter\nRegularization, L1 Regularization, Dataset Augmentation, Noise Robustness, Injecting Noise at the Output\nTargets, Early Stopping Parameter Tying and Parameter Sharing, Dropout, Batch Normalization, Parameter"
         },
         {
-          "page": 210,
+          "page": 69,
           "score": 0.0159,
-          "text": "uation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies and\nInnovation\n(22MEO05)\nStrategic\nEntrepreneurship\n(22MBO02)\nIndian\nTraditional\nKnowledge\n(22EGO03)\nProfessional\nElective #6 Explainable AI (22ADE83N)\nML Ops\n(22ADE84N)\nHealthcare\nAnalytics\n(22ADE85N)\nAI and Cyber\nForensics\n(22ADE86N)\nImmersive\nTechnologies\n(22CIE24)"
+          "text": "ive \u2013 I 3 - 3 40 60 3\n5. 22CSC11N Data Base Management Systems 3 - 3 40 60 3\n6. 22MBC01 Engineering Economics and Accountancy 3 - 3 40 60 3\n7. 22CEM01 Environmental Science 2 - 2 - 50 Non- Credit\nPRACTICAL\n8. 22ITC09N Enterprise Application Development lab - 3 3 50 50 1.5\n9. 22CSC13N Database Management Systems Lab - 3 3 50 50 1.5\n10. 22ADC42N Fundamentals of Machine Learning Lab - 3 3 50 50 1.5\n12. 22ADU01 Upskill Certification Course-I 60 Hours - - 0.5\nTOTAL 20 9 410 560 23\nClock Hours per week: 29\nProfessional\nElective #1\nDigital Image\nProcessing\n(22ADE43N)\nModern Mobile\nApplication\nDevelopment\n(22ITE04)\nFormal Language\nTheory and\nCompiler Design\n(22ADE44N)\nData\nWarehousing\n(22ADE45N)\nPrinciples of\nProgramming\nLanguages\n(22ADE46N)"
         }
       ],
-      "retrieval_s": 0.061,
-      "generation_s": 21.8,
-      "total_s": 21.861,
+      "retrieval_s": 0.029,
+      "generation_s": 2.901,
+      "total_s": 2.931,
       "tokens": {
-        "completion_tokens": 3,
-        "prompt_tokens": 1171,
-        "total_tokens": 1174,
+        "prompt_tokens": 1249,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 440
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1252
       },
       "correct": true,
       "hallucinated": false,
@@ -1499,17 +1525,17 @@
         },
         {
           "page": 210,
-          "score": 0.0315,
+          "score": 0.0304,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VIII\nS.No.\nCourse\nCode\nTitle of the\nCourse\nScheme of\nInstruction Scheme of Examination\nCredits\nHours per Week Duration of SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1 Professional\nElective \u2013 6\n3 - 3 40 60 3\n2 Open Elective \u2013 3 3 - 3 40 60 3\nPRACTICAL\n3. 22ADC81N Technical Seminar - 2 - 50 - 1\n4.\n22ADC82N\nProject Part -II\n08 Hours per week\n/180 Hours Industry\n-\nTOTAL 06 02 230 220 11\nClock Hours Per Week: 08\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practica SEE - Semester End Examination\nOpen\nElective #3\nEngineering\nLeadership\n(22MBO04)\nIntroduction\nto Operations\nResearch\n(22MEO04)\nResearch\nMethodologies"
         },
         {
           "page": 170,
-          "score": 0.0299,
+          "score": 0.0296,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 VII\nS.\nNo.\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC71N Principles of Big Data Analytics 3 - 3 40 60 3\n2. Professional Elective -5 3 - 3 40 60 3\n3. Open Elective -2 3 - 3 40 60 3\n4. 22EEM01 Universal Human Values II: Understanding\nHarmony\n1 - - 50 - 1\nPRACTICAL\n5. 22ADC72N Principles Big Data Analytics\nLab\n- 3 3 50 50 1.5\n6. Professional Elective \u20135 Lab - 3 3 50 50 1.5\n7. 22ADC73N Project Part \u2013 1 - 4 - 50 - 2\nTOTAL 10 10 370 280 15\nClock Hours Per Week: 20\nL: Lecture D: Drawing CIE \u2013 Continuous Internal Evaluation\nT: Tutorial P: Practical SEE - Semester End"
         },
         {
           "page": 68,
-          "score": 0.029,
+          "score": 0.0296,
           "text": "\u2022 Variety and relevance of learning experience\n\u2022 Practical applications, relationships with basic theory and concepts taught in the course\nEvaluation of Internship: The internship of the students will be evaluated in three stages:\na. Evaluation by the Industry ( in the scale of 1 to 10 where 1-Unsatisfactory; 10-Excellent)\nb. Evaluation by faculty Mentor on the basis of site visit(s) or periodic communication (15\nmarks)\nc. Evaluation through seminar presentation/Viva-Voce at the Institute(This can be reflected\nthrough marks assigned by Faculty Mentor (25 marks)\nFor further details regarding templates, assessment guidelines please refer to the document from page\nnumber 16 onwards available at: https://www.cbit.ac.in/wp-content/uploads/2019/04/R22-Rules-\nwith-internship-guidelines-10-11-2022..pdf"
         },
         {
@@ -1518,16 +1544,16 @@
           "text": "Chaitanya Bharathi Institute of Technology\n22MBC01\nENGINEERING ECONOMICS AND ACCOUNTANCY\nInstruction 3 Hours per week\nDuration of End Examination 3 Hours\nSemester End Examination 60 Marks\nContinuous Internal Evaluation 40 Marks\nCredits 3\nCOURSE OBJECTIVES: This course aims to\n1. To demonstrate the importance of Managerial Economics in Decision Making.\n2. To explain the concept of Accountancy and provide basic knowledge on preparation of Final accounts.\n3. To understand the importance of Project Evaluation in achieving a firm\u2019s Objective.\nCOURSE OUTCOMES: After Completion of the Course, Student will be able to:\n1. Apply fundamental knowledge of Managerial Economics Concepts and Tools.\n2. Analyze various aspects of Demand Analysis, Supply and Demand Forecasting.\n3. Understand Production and Cost relationships to make the best use of resources available.\n4. Apply Accountancy Concepts and"
         }
       ],
-      "retrieval_s": 0.045,
-      "generation_s": 26.286,
-      "total_s": 26.331,
+      "retrieval_s": 0.053,
+      "generation_s": 4.028,
+      "total_s": 4.081,
       "tokens": {
-        "completion_tokens": 3,
         "prompt_tokens": 1384,
-        "total_tokens": 1387,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 109
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1387
       },
       "correct": true,
       "hallucinated": false,
@@ -1543,10 +1569,11 @@
       "question": "How many seats does the Artificial Intelligence and Data Science programme admit each year?",
       "expected_answer": "Not in the document. No intake or sanctioned strength is given.",
       "source_pages": [],
-      "answer": "The Artificial Intelligence and Data Science programme admits 18 seats each year.",
-      "refused": false,
+      "answer": "NOT_FOUND",
+      "refused": true,
       "cited_pages": [],
       "retrieved_pages": [
+        1,
         2,
         99,
         127
@@ -1554,43 +1581,43 @@
       "passages": [
         {
           "page": 2,
-          "score": 0.032,
+          "score": 0.0323,
           "text": "DEPARTMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\nInstitute Vision\n\u201cTo be the center of excellence in technical education and research\u201d\nInstitute Mission\n\u201cTo address the emerging needs through quality technical education and advanced research\u201d\nDepartment Vision\n\u201cTo be a globally recognized center of excellence in the field of Artificial Intelligence and Data\nScience that produces innovative pioneers and research experts capable of addressing complex\nreal-world challenges and contributing to the socio-economic development of the nation.\u201d\nDepartment Mission\nM1: To provide cutting-edge education in the field of Artificial Intelligence and Data Science\nthat is rooted in ethical and moral values.\nM2: To establish strong partnerships with industries and research organizations in the field of\nArtificial Intelligence and Data Science, and to excel in the emerging areas of research"
         },
         {
           "page": 127,
-          "score": 0.0308,
+          "score": 0.0311,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER-VI\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of Examination\nCredits Hours per\nWeek\nDuration\nof SEE in\nHours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC61N Artificial Intelligence 3 - 3 40 60 3\n2. 22CIC07N Industrial Internet of Things 3 - 3 40 60 3\n3. 22ITC29N Cloud Computing 3 - 3 40 60 3\n4. Professional Elective \u2013 3 3 - 3 40 60 3\n5. Professional Elective \u2013 4 3 - 3 40 60 3\n6. Open Elective \u2013 1 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC62N Artificial Intelligence Lab - 3 3 50 50 1.5\n8. 22CIC25 Internet of Things Lab - 3 3 50 50 1.5\n9. 22EGC03 Employability Skills - 2 3 50 50 1\n10. 22ADU02 Upskill Certification Course -- - - - 0.5\nTOTAL 18 8 390 510 22.5\nClock Hours Per Week: 26\nL: Lecture"
         },
         {
           "page": 99,
-          "score": 0.0308,
+          "score": 0.031,
           "text": "CHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY\n(AUTONOMOUS)\nDEPATMENT OF ARTIFICIAL INTELLIGENCE & DATA SCIENCE\n(In line with AICTE Model Curriculum with effect from AY 2024-25)\nSEMESTER \u2013 V\nL: Lecture T: Tutorial CIE \u2013 Continuous Internal Evaluation\nD: Drawing P: Practical SEE - Semester End Examination\nS. No\nCourse\nCode\nTitle of the Course\nScheme of\nInstruction\nScheme of\nExamination\nCredits Hours per\nWeek\nDuration\nof SEE\nin Hours\nMaximum\nMarks\nL/T P/D CIE SEE\nTHEORY\n1. 22ADC51N Advanced Artificial Neural Networks 3 - 3 40 60 3\n2. 22ADC52N Introduction to Data Science 3 - 3 40 60 3\n3. 22CSC15N Operating Systems 3 - 3 40 60 3\n4. 22CSC21N Software Engineering 3 - 3 40 60 3\n5. 22ITC10N Computer Networks 3 - 3 40 60 3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50"
         },
         {
           "page": 2,
-          "score": 0.0306,
+          "score": 0.0301,
           "text": "To establish strong partnerships with industries and research organizations in the field of\nArtificial Intelligence and Data Science, and to excel in the emerging areas of research by\ncreating innovative solutions.\nM3: To cultivate a strong sense of social responsibility among students, fostering their\ninclination to utilize their knowledge and skills for the betterment of society.\nM4: To motivate and mentor students to become trailblazers in Artificial Intelligence and Data\nScience, and develop an entrepreneurial mindset that nurtures innovation and creativity.\nProgram Educational Objectives (PEOs) of B.E (AI&DS)\nGraduates of AI & DS will be able to:\nPEO1: Adapt emerging technologies of Artificial Intelligence & Data Science and develop\nstate of the art solutions in the fields of Manufacturing, Agriculture, Health-care, Education,\nand Cyber Security.\nPEO2: Exhibit professional"
         },
         {
-          "page": 99,
-          "score": 0.0303,
-          "text": "3\n6. Professional Elective \u2013 2 3 - 3 40 60 3\nPRACTICAL\n7. 22ADC53N Advanced Artificial Neural Networks Lab - 3 3 50 50 1.5\n8. 22ADC54N Introduction to Data Science Lab - 3 3 50 50 1.5\n9. 22ADC55N Mini Project - 2 - 50 - 1\n8. 22ADI02 Industrial / Rural Internship 4-6 Weeks 135 Hours - 50 2\nTOTAL 18 8 440 460 24\nClock Hours Per Week: 26\nProfessional\nElective #2\nFederated\nMachine\nLearning\n(22ADE56N)\nApplied Predictive\nAnalytics\n(22ADE57N)\nBusiness\nIntelligence\n(22ADE58N)\nPrinciples of\nCryptography\n(22ADE59N)\nNatural Language\nProcessing with\nTransformers\n(22ADE50N)"
+          "page": 1,
+          "score": 0.0299,
+          "text": "B.E. (ARTIFICIAL INTELLIGENCE AND DATA SCIENCE)\nSCHEME OF INSTRUCTION AND SYLLABI OF\nB.E. / B.TECH. I to VIII Semesters FOR\n(In line with AICTE Model Curriculum with effect from AY 2022-23)\n(R\u201322 A Regulation)\nCHAITANYA BHARATHI INSTITUTE OF TECHNOLOGY (A)\nAffiliated to OU, Approved by AICTE, Accredited by NBA, NAAC (A++) Kokapet Village, Gandipet Mandal,\nHyderabad\u2013 500 075. Telangana\nE-Mail: principal@cbit.ac.in; Website: www.cbit.ac.in; Phone Nos.: 040-24193276 / 277 / 279"
         }
       ],
-      "retrieval_s": 0.083,
-      "generation_s": 30.083,
-      "total_s": 30.166,
+      "retrieval_s": 0.04,
+      "generation_s": 3.112,
+      "total_s": 3.152,
       "tokens": {
-        "completion_tokens": 16,
-        "prompt_tokens": 1509,
-        "total_tokens": 1525,
+        "prompt_tokens": 1436,
         "prompt_tokens_details": {
-          "cached_tokens": 0
-        }
+          "cached_tokens": 688
+        },
+        "completion_tokens": 3,
+        "total_tokens": 1439
       },
-      "correct": false,
-      "hallucinated": true,
+      "correct": true,
+      "hallucinated": false,
       "fabricated_citation": false,
       "fact_coverage": 0.0,
       "facts_hit": 0,
@@ -1599,11 +1626,11 @@
   ],
   "meta": {
     "tag": "hybrid",
-    "config": "model=qwen2.5-1.5b-instruct-q4_k_m retrieval=hybrid chunk=900/180 prompt=strict top_k=5",
+    "config": "model=qwen2.5:3b retrieval=hybrid chunk=900/180 prompt=strict top_k=5",
     "config_fields": {
-      "chat_base_url": "http://127.0.0.1:8181/v1",
-      "chat_model": "qwen2.5-1.5b-instruct-q4_k_m",
-      "embed_base_url": "http://127.0.0.1:8182/v1",
+      "chat_base_url": "http://localhost:11434/v1",
+      "chat_model": "qwen2.5:3b",
+      "embed_base_url": "http://localhost:11434/v1",
       "embed_model": "nomic-embed-text",
       "embed_doc_prefix": "search_document: ",
       "embed_query_prefix": "search_query: ",
@@ -1624,29 +1651,31 @@
     },
     "document_fingerprint": "b022a237ac9efe03",
     "environment": {
-      "platform": "Linux-7.3.4-x86_64-with-glibc2.35",
-      "python": "3.10.12",
-      "cpu_count": 1,
-      "ram_gb": 2.1
+      "platform": "macOS-27.3.1-arm64-arm-64bit-Mach-O",
+      "python": "3.13.1",
+      "cpu_count": 8,
+      "ram_gb": 8.6
     }
   },
   "memory": {
-    "peak_app_mb": 66.4,
-    "peak_model_server_mb": 1640.0,
-    "peak_total_mb": 1706.4
+    "peak_app_mb": 66.0,
+    "peak_model_server_mb": 2484.3,
+    "peak_total_mb": 2550.3
   },
   "summary": {
     "questions": 25,
-    "accuracy_pct": 56.0,
+    "accuracy_pct": 60.0,
     "accuracy_answerable_pct": 50.0,
-    "refusal_rate_unanswerable_pct": 80.0,
-    "hallucination_rate_pct": 20.0,
-    "fabricated_citation_pct": 0.0,
-    "avg_response_s": 28.184,
-    "p95_response_s": 36.243,
-    "avg_retrieval_s": 0.07,
-    "avg_generation_s": 28.113,
-    "accuracy_easy_pct": 80.0,
-    "accuracy_hard_pct": 20.0
+    "refusal_rate_unanswerable_pct": 100.0,
+    "hallucination_rate_pct": 0.0,
+    "wrong_answer_pct": 20.0,
+    "fabricated_citation_pct": 12.0,
+    "answers_citing_page_pct": 100.0,
+    "avg_response_s": 3.837,
+    "p95_response_s": 4.841,
+    "avg_retrieval_s": 0.047,
+    "avg_generation_s": 3.789,
+    "accuracy_easy_pct": 70.0,
+    "accuracy_hard_pct": 30.0
   }
 }

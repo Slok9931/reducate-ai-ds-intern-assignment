@@ -16,7 +16,8 @@ def show(result: dict) -> None:
     if result["refused"]:
         print("(the model found no answer in the document)")
     pages = result["cited_pages"] or result["retrieved_pages"]
-    print("Pages used: " + ", ".join(f"p. {p}" for p in pages))
+    label = "Pages searched: " if result["refused"] else "Pages used: "
+    print(label + ", ".join(f"p. {p}" for p in pages))
     print("Passages retrieved:")
     for passage in result["passages"][:3]:
         snippet = passage["text"].replace("\n", " ")[:180]
@@ -27,7 +28,7 @@ def show(result: dict) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Local document question answering")
     parser.add_argument("--pdf", default=DEFAULT_PDF)
-    parser.add_argument("--config", default="base", choices=list(config_module.PRESETS))
+    parser.add_argument("--config", default="hybrid", choices=list(config_module.PRESETS))
     parser.add_argument("--ask", help="ask one question and exit")
     args = parser.parse_args()
 

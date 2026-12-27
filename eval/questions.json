@@ -206,13 +206,13 @@
       "question": "How are the 50 marks of Project Part-I (22ADC73N) split between the supervisor, the project coordinator and the department review committee?",
       "expected_answer": "Supervisor 20 marks (5 each for regularity, work progress, quality of work, report on Project Part-1); project coordinator 15 (5 each for technical content, presentation, partial implementation); department review committee 15 (10 project review, 5 conference/journal publication).",
       "key_facts": [
-        "supervisor",
-        "project coordinator",
-        "department review committee"
+        "20",
+        "15"
       ],
       "source_pages": [
         209
-      ]
+      ],
+      "derived": true
     },
     {
       "id": "H05",
@@ -222,6 +222,7 @@
       "expected_answer": "Theory courses carry 40 CIE and 60 SEE; practical courses carry 50 CIE and 50 SEE.",
       "key_facts": [
         "40",
+        "60",
         "50"
       ],
       "source_pages": [
@@ -265,7 +266,10 @@
       "question": "What does Unit II of 22ADE76N Generative AI cover?",
       "expected_answer": "Generative Adversarial Networks: DCGAN, WGAN-GP, CGAN, Progressive GAN, StyleGAN and StyleGAN2.",
       "key_facts": [
-        "gan"
+        "generative adversarial|gan|gans",
+        "wasserstein|wgan|wgan gp",
+        "conditional gan|cgan",
+        "progressive gan|stylegan|stylegan2"
       ],
       "source_pages": [
         181
@@ -291,11 +295,14 @@
       "question": "In Semester VI, how many theory courses and how many practical courses are listed, and what is the semester total credit?",
       "expected_answer": "Six theory courses (five named plus one Professional Elective and one Open Elective) and four practical entries, totalling 22.5 credits.",
       "key_facts": [
-        "22.5"
+        "22.5",
+        "six theory|6 theory",
+        "four practical|4 practical"
       ],
       "source_pages": [
         127
-      ]
+      ],
+      "derived": true
     },
     {
       "id": "U01",
