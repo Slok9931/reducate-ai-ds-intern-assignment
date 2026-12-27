@@ -67,6 +67,19 @@ def is_refusal(answer: str) -> bool:
     return bool(DECLINES.search(re.split(r"(?<=[a-z0-9)\]][.!?])\s", text, maxsplit=1)[0]))
 
 
+def display_text(answer: str) -> str:
+    """The answer as shown to a reader.
+
+    The model's page numbers are not reliable, so they are removed here, and
+    source_pages() works the page out from the retrieved passages.
+    """
+    text = CITATION.sub("", answer)
+    text = re.sub(r"^\s*\[\d\]\s*", "", text)   # a copied passage number
+    text = re.sub(r"[ \t]+([.,;:])", r"\1", text)
+    text = re.sub(r"([.!?])\.+", r"\1", text)
+    return text.strip()
+
+
 def source_pages(answer: str, question: str, passages: list, limit: int = 1) -> list:
     """Pick the retrieved page whose text best supports the answer.
 

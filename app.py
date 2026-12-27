@@ -4,7 +4,6 @@
     python app.py --ask "..."          # one question, then exit
 """
 import argparse
-import re
 import sys
 
 from rag import answer, config as config_module, index, retrieval
@@ -13,12 +12,7 @@ DEFAULT_PDF = "data/source.pdf"
 
 
 def show(result: dict) -> None:
-    # The model's page numbers are not reliable, so they are removed here and
-    # the page is worked out from the retrieved passages.
-    text = answer.CITATION.sub("", result["answer"])
-    text = re.sub(r"[ \t]+([.,;:])", r"\1", text)
-    text = re.sub(r"([.!?])\.+", r"\1", text)
-    print("\n" + text.strip() + "\n")
+    print("\n" + answer.display_text(result["answer"]) + "\n")
     if result["refused"]:
         print("(the model found no answer in the document)")
     if result["refused"]:

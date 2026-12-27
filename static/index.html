@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syllabus assistant</title>
+<style>
+  /* The browser's PDF viewer highlights in lilac, so evidence is lilac here too. */
+  :root { --ink:#1d1a2b; --soft:#625e73; --line:#dcd9e5; --paper:#fff; --desk:#f3f2f7;
+          --brand:#3d2c8d; --mark:#e6d3fb; --amber:#7a4b00; --amber-bg:#fff3dc; --ok:#17734a; }
+  * { box-sizing:border-box; }
+  body { position:fixed; inset:0; margin:0; overflow:hidden; display:grid; grid-template:auto minmax(0,1fr) / minmax(0,1.12fr) minmax(400px,1fr);
+         font:16px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif; color:var(--ink); background:var(--desk); }
+  button, input { font:inherit; color:inherit; }
+  button { cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  :focus-visible { outline:3px solid #9a86e8; outline-offset:2px; }
+
+  header { grid-column:1/-1; display:flex; align-items:center; gap:16px; padding:12px 20px; background:var(--ink); color:#fff; }
+  h1 { margin:0; font-size:19px; font-weight:600; }
+  header .doc { color:#c5c0d6; font-size:15px; }
+  #net { margin-left:auto; display:flex; align-items:center; gap:8px; font-size:15px; }
+  #net::before { content:""; width:9px; height:9px; border-radius:50%; background:#6fd6a4; }
+
+  .pdf { display:flex; flex-direction:column; min-height:0; padding:14px 0 14px 14px; }
+  .sheet { flex:1; min-height:0; display:flex; flex-direction:column; background:var(--paper);
+           border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  .pager { display:flex; align-items:center; gap:8px; padding:8px 12px; border-bottom:1px solid var(--line); font-size:15px; }
+  .pager button { width:34px; height:34px; border:1px solid var(--line); border-radius:7px; background:var(--paper); }
+  .pager button:hover { border-color:var(--brand); }
+  .pager input { width:58px; height:34px; text-align:center; border:1px solid #918ca3; border-radius:7px; }
+  #why { margin-left:auto; color:var(--soft); }
+  iframe { flex:1; width:100%; border:0; }
+
+  .chat { display:flex; flex-direction:column; min-height:0; padding:14px; }
+  #log { flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:14px; padding-bottom:14px; }
+  .hello { margin:auto 0; padding:0 8px; }
+  .hello h2 { margin:0 0 8px; font-size:30px; line-height:1.2; font-weight:600; text-wrap:balance; }
+  .hello p { margin:0; color:var(--soft); max-width:44ch; font-size:17px; }
+  .q { align-self:flex-end; max-width:86%; padding:10px 15px; background:var(--brand); color:#fff;
+       border-radius:14px 14px 3px 14px; overflow-wrap:anywhere; }
+  .a { padding:16px 18px; background:var(--paper); border:1px solid var(--line); border-radius:3px 14px 14px 14px; }
+  .a .text { font-size:19px; line-height:1.45; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .a.none { background:var(--amber-bg); border-color:#ecd3a1; }
+  .a.none .text { color:var(--amber); font-weight:600; }
+  .a.none .note { margin-top:4px; color:var(--amber); }
+  .a.wait .text { color:var(--soft); font-size:17px; }
+  .proof { margin:12px 0 0; font:16px/1.6 "Times New Roman",Times,serif; overflow-wrap:anywhere; }
+  mark { background:var(--mark); color:inherit; padding:2px 4px; border-radius:3px;
+         -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .tags { display:flex; flex-wrap:wrap; gap:7px; align-items:center; margin-top:14px; font-size:14px; color:var(--soft); }
+  .tag { padding:4px 11px; border:1px solid var(--line); border-radius:7px; background:var(--paper); }
+  .tag:hover { border-color:var(--brand); }
+  .tag.main { background:var(--brand); border-color:var(--brand); color:#fff; font-weight:600; font-size:15px; }
+  .tag[aria-current] { box-shadow:0 0 0 2px var(--paper), 0 0 0 4px var(--brand); }
+  .took { margin-left:auto; }
+
+  #examples { display:flex; flex-direction:column; gap:7px; padding-bottom:12px; }
+  #examples button { text-align:left; padding:9px 14px; background:var(--paper); border:1px solid var(--line); border-radius:9px; font-size:15px; }
+  #examples button:hover:enabled { border-color:var(--brand); }
+  form { display:flex; gap:8px; padding:7px; background:var(--paper); border:1px solid #918ca3; border-radius:12px; }
+  form:focus-within { border-color:var(--brand); box-shadow:0 0 0 3px #dcd3fb; }
+  form input { flex:1; min-width:0; padding:8px 10px; border:0; outline:0; background:none; }
+  form button { padding:0 20px; min-height:42px; border:0; border-radius:8px; background:var(--brand); color:#fff; font-weight:600; }
+  #clear { padding:4px 11px; border:1px solid #6d6783; border-radius:7px; background:none; font-size:15px; }
+  #clear:hover { border-color:#fff; }
+
+  @media (max-width:900px) {
+    body { grid-template:auto 42vh minmax(0,1fr) / minmax(0,1fr); }
+    header .doc, #why { display:none; }
+    .pdf { padding:10px 10px 0; } .chat { padding:10px; }
+    .hello h2 { font-size:22px; } #examples { max-height:26vh; overflow-y:auto; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Syllabus assistant</h1>
+  <span class="doc">CBIT, B.E. AI and Data Science, 233 pages</span>
+  <span id="net" role="status"></span>
+  <button id="clear">Clear chat</button>
+</header>
+
+<section class="pdf" aria-label="Document">
+  <div class="sheet">
+    <div class="pager">
+      <button id="prev" aria-label="Previous page">←</button>
+      <label>Page <input id="page" inputmode="numeric" value="1" aria-label="Page number"></label> of 233
+      <button id="next" aria-label="Next page">→</button>
+      <span id="why"></span>
+    </div>
+    <iframe id="viewer" title="Syllabus PDF" src="/source.pdf#toolbar=0&navpanes=0&view=FitH&page=1"></iframe>
+  </div>
+</section>
+
+<section class="chat" aria-label="Questions and answers">
+  <div id="log" aria-live="polite"></div>
+  <div id="examples"></div>
+  <form id="form">
+    <input id="box" aria-label="Your question" placeholder="Ask about a course, unit or credit" autocomplete="off" maxlength="500">
+    <button id="send">Ask</button>
+  </form>
+</section>
+
+<script>
+const EXAMPLES = [
+  "How many credits does the course 22ADC51N Advanced Artificial Neural Networks carry?",
+  "What does Unit II of 22ADE76N Generative AI cover?",
+  "What is the annual tuition fee for the B.E. Artificial Intelligence and Data Science programme?",
+];
+const LAST_PAGE = 233;
+const $ = id => document.getElementById(id);
+const log = $("log");
+let current = 1, jumps = 0, busy = false;
+
+// Model output is always added as plain text, never as HTML.
+function add(tag, cls, text, parent) {
+  const el = document.createElement(tag);
+  if (cls) el.className = cls;
+  if (text) el.textContent = text;
+  parent.append(el);
+  return el;
+}
+
+/* ---- the PDF ---- */
+
+function openPage(page, highlight = null, tag = null) {
+  current = Math.min(Math.max(page, 1), LAST_PAGE);
+  // "#:~:text=" asks the browser's own PDF viewer to highlight those words.
+  const safe = text => encodeURIComponent(text).replace(/-/g, "%2D");
+  const mark = highlight
+    ? "&:~:text=" + (highlight.before ? safe(highlight.before) + "-," : "") + safe(highlight.quote) : "";
+  // The changing number makes the viewer reload, so it always jumps.
+  $("viewer").contentWindow.location.replace(
+    `/source.pdf?jump=${++jumps}#toolbar=0&navpanes=0&view=FitH&page=${current}${mark}`);
+  $("page").value = current;
+  $("prev").disabled = current === 1;
+  $("next").disabled = current === LAST_PAGE;
+  $("why").textContent = tag?.classList.contains("main") ? "Source of the answer" : "";
+  document.querySelectorAll(".tag[aria-current]").forEach(t => t.removeAttribute("aria-current"));
+  if (tag) tag.setAttribute("aria-current", "true");
+}
+
+function pageTag(page, parent, main = false, highlight = null) {
+  const el = add("button", main ? "tag main" : "tag", main ? `Page ${page}` : page, parent);
+  el.setAttribute("aria-label", `Open page ${page} of the PDF`);
+  el.onclick = () => openPage(page, highlight, el);
+  return el;
+}
+
+/* ---- the chat ---- */
+
+function showAnswer(card, data) {
+  card.replaceChildren();
+  card.className = data.refused ? "a none" : "a";
+  add("div", "text", data.refused ? "Not found in this document" : data.answer, card);
+  if (data.refused) $("why").textContent = "";
+  if (data.refused) add("div", "note", "The assistant does not guess when the pages do not say.", card);
+  if (data.source) add("mark", "", data.source.quote, add("p", "proof", "", card));
+
+  const tags = add("div", "tags", "", card);
+  if (data.source) {
+    add("span", "", "Source", tags);
+    const tag = pageTag(data.source.page, tags, true, data.source.highlight);
+    openPage(data.source.page, data.source.highlight, tag);
+  }
+  if (data.other_pages.length) {
+    add("span", "", data.source ? "Also checked" : "Pages checked", tags);
+    data.other_pages.forEach(p => pageTag(p, tags));
+  }
+  add("span", "took", `${data.seconds.toFixed(1)} s`, tags);
+}
+
+function setBusy(on) {
+  busy = on;
+  document.querySelectorAll("#send, #clear, #examples button").forEach(b => b.disabled = on);
+}
+
+async function ask(question) {
+  if (!question || busy) return;
+  log.querySelector(".hello")?.remove();
+  [...$("examples").children].find(b => b.textContent === question)?.remove();
+  setBusy(true);
+  add("div", "q", question, log);
+  const card = add("div", "a wait", "", log);
+  const status = add("div", "text", "Searching 233 pages", card);
+  const began = Date.now();
+  const timer = setInterval(() => {
+    status.textContent = `Searching 233 pages, ${Math.floor((Date.now() - began) / 1000)} s`;
+  }, 1000);
+  log.scrollTop = log.scrollHeight;
+  try {
+    const reply = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+                                        body: JSON.stringify({ question }) });
+    const data = await reply.json();
+    if (!reply.ok) throw new Error(data.error);
+    showAnswer(card, data);
+  } catch (err) {
+    card.className = "a none";
+    card.replaceChildren();
+    add("div", "text", err instanceof TypeError
+      ? "The assistant has stopped. Start it again with: python3 web.py" : err.message, card);
+  }
+  clearInterval(timer);
+  setBusy(false);
+  log.scrollTop = log.scrollHeight;
+  $("box").focus({ preventScroll: true });
+}
+
+function reset() {
+  log.replaceChildren();
+  const hello = add("div", "hello", "", log);
+  add("h2", "", "Ask the syllabus. See the page that proves it.", hello);
+  add("p", "", "The AI runs on this laptop, so the document and your questions stay here.", hello);
+  $("examples").replaceChildren();
+  EXAMPLES.forEach(q => { add("button", "", q, $("examples")).onclick = () => ask(q); });
+  openPage(1);
+}
+
+function showNetwork() {
+  $("net").textContent = navigator.onLine ? "Running on this laptop" : "No internet, still running on this laptop";
+}
+
+$("form").onsubmit = e => {
+  e.preventDefault();
+  if (busy) return;
+  const question = $("box").value.trim();
+  $("box").value = "";
+  ask(question);
+};
+$("prev").onclick = () => openPage(current - 1);
+$("next").onclick = () => openPage(current + 1);
+$("page").onchange = () => openPage(parseInt($("page").value, 10) || current);
+$("clear").onclick = reset;
+window.addEventListener("online", showNetwork);
+window.addEventListener("offline", showNetwork);
+$("viewer").addEventListener("load", reset, { once: true });
+showNetwork();
+</script>
+</body>
+</html>

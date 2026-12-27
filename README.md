@@ -41,10 +41,12 @@ python -m pip install -r requirements.txt
 python scripts/build_index.py
 
 # 4. ask questions
-python app.py
+python web.py                   # in the browser, with the PDF beside the answers
+python app.py                   # or in the terminal
 ```
 
-First question takes a few seconds longer while Ollama loads the model.
+First question takes a few seconds longer while Ollama loads the model. Use Chrome, Edge
+or Brave for the browser version, because the page tags rely on their PDF viewer.
 
 If `data/source.pdf` is missing, `python scripts/fetch_document.py` downloads it
 again from the public URL and checks it is 233 pages.
@@ -119,6 +121,7 @@ Results, the before/after table and the failure analysis are in
 ## Repository layout
 
 ```
+web.py, static/         ask questions in the browser (standard library only, works offline)
 app.py                  ask questions from the terminal
 rag/                    the assistant: document, retrieval, answer, index, memory
 scripts/                fetch the PDF, build the index, run the evaluation, build the report
